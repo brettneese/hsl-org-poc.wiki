@@ -1,0 +1,32 @@
+## When
+
+Canceled. If anyone wants to take this on then step up and post to the
+discussion group.
+
+## Event Description
+
+Let's get the woodworking tools set up out back and make use of them.
+
+Bring your projects or just your curiosity. This event is open to
+everyone interested in woodworking.
+
+Come out if you want to use or learn more about a specific woodworking
+tool. See our list of
+<a href="WoodShop#Tools" class="wikilink" title="wood shop tools.">wood
+shop tools.</a>
+
+Some tools require a checkout process or class to use them on your own.
+This will be a good time to get checked out on most of the woodworking
+tools. The table saw and router will require a full safety certification
+before you use them on your own.
+
+I am currently looking for volunteers with woodworking experience to
+help host woodworking day on a monthly bases. If you or someone you know
+may be interested please reach out. See this [volunteermatch
+page](https://www.volunteermatch.org/search/opp3763191.jsp) with more
+info.
+
+<a href="Category:Events" class="wikilink"
+title="Category:Events">Category:Events</a>
+<a href="Category:WoodShop" class="wikilink"
+title="Category:WoodShop">Category:WoodShop</a>
