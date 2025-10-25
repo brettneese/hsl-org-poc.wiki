@@ -1,12 +1,11 @@
 ## Overview
 
 IT is organized and managed by the
-<a href="Operations_team" class="wikilink"
-title="Operations team">Operations team</a>, primarily Will Bradley and
+[Operations team](Operations-team), primarily Will Bradley and
 Ryan Rix. Our network is a pretty standard network, all things
 considered, with a few caveats:
 
-- access to the <a href="dn42" class="wikilink" title="dn42">dn42</a>
+- access to the [dn42](dn42)
   hacker darknet
 - pfSense routing
 
@@ -24,7 +23,7 @@ From the outside, hsl-border1 exposes the following ports:
   - forwards to hsl-access.hsl.dn42:81
 - 179/tcp open bgp
   - bgp running on hsl-border1 for
-    <a href="dn42" class="wikilink" title="dn42">dn42</a>
+    [dn42](dn42)
 - 443/tcp open https
   - hsl-border1 pfSense administration interface
 - 1999/tcp open tcp-id-port
@@ -51,7 +50,7 @@ From the outside, hsl-border1 exposes the following ports:
 .1 is hsl-border1.hsl.dn42, our main router and gateway to the wide
 world of the internet. This machine serves as our connection to the
 OneAxis PPP setup as well as the
-<a href="dn42" class="wikilink" title="dn42">dn42</a> darknet.
+[dn42](dn42) darknet.
 
 The machine is a pfSense box running upstairs, labelled hsl-firewall
 
@@ -166,8 +165,7 @@ This is one of the three IP cameras in the space.
 
 intranet.hsl.dn42 provides the heart of our infrastructure system.
 Responsible for managing access to the 23b
-<a href="Open_Access_Control" class="wikilink"
-title="Open Access Control">Open Access Control</a> board which manages
+[Open Access Control](Open-Access-Control) board which manages
 our door locks via port 80. This machine also hosts the UniFi control
 software which manages the wireless APs on our network.
 

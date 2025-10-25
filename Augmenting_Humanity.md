@@ -9,9 +9,6 @@ For now we should steal ruthlessly from our friends at:
 
 See related projects:
 
-- <a href="Evoked_Potential_Eye_Mask" class="wikilink"
-  title="Evoked Potential Eye Mask">Evoked Potential Eye Mask</a>
-- <a href="Wearable_Computing" class="wikilink"
-  title="Wearable Computing">Wearable Computing</a>
-- <a href="Trans_Cranial_DC_Stimulation" class="wikilink"
-  title="Trans Cranial DC Stimulation">Trans Cranial DC Stimulation</a>
+- [Evoked Potential Eye Mask](Evoked-Potential-Eye-Mask)
+- [Wearable Computing](Wearable-Computing)
+- [Trans Cranial DC Stimulation](Trans-Cranial-DC-Stimulation)

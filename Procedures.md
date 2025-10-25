@@ -13,17 +13,14 @@ Put operational procedures here.
   photo, and place in admin locker.
   - Jotform is sent to board@ notifying board
 - **Treasurer:** Confirm form and payment, record details in membership
-  spreadsheet, and *notify <a href="operations_team" class="wikilink"
-  title="operations team">operations team</a> of new member.*
+  spreadsheet, and *notify [operations team](operations-team) of new member.*
 - **Welcoming Team:**
   - Email new member with
-    <a href="Member_Welcome_Letter" class="wikilink"
-    title="Member Welcome Letter">Member Welcome Letter</a> and suggest
+    [Member Welcome Letter](Member-Welcome-Letter) and suggest
     a time to come in for a new member orientation. Create calendar
     appointment with the appropriate team member.
   - Greet member at space; give them the
-    <a href="Walk_Through_Orientation" class="wikilink"
-    title="Walk Through Orientation">Walk Through Orientation</a>.
+    [Walk Through Orientation](Walk-Through-Orientation).
 
 ### Member Nonpayment/Cancellation
 
@@ -34,8 +31,7 @@ Put operational procedures here.
   portions of months during which they had access, the member must pay
   the difference.
 - **Operations Team:** When notified of nonpayment or resumption of
-  payment, follow the <a href="Access_Card_Procedure" class="wikilink"
-  title="Access Card Procedure">Access Card Procedure</a>.
+  payment, follow the [Access Card Procedure](Access-Card-Procedure).
 
 ### Equipment Certification
 
@@ -46,8 +42,7 @@ When someone wants to use equipment they're not certified for:
 - If there is no class scheduled, suggest that the member email the
   group asking for a class. Alternatively, if there is time and a
   certified member is onsite, they may give an impromptu class according
-  to the <a href="Rules" class="wikilink"
-  title="Equipment Use Guidelines">Equipment Use Guidelines</a>.
+  to the [Equipment Use Guidelines](Rules).
 
 ### Sales, membership payments, and donations
 
@@ -68,10 +63,8 @@ the buyer via e-mail.
 ### Purchase Requests
 
 To request the Board to purchase something, follow instructions on the
-<a href="Procurement_Request" class="wikilink"
-title="Procurement Request">Procurement Request</a> page.
+[Procurement Request](Procurement-Request) page.
 
 ### Tool Acquisition
 
-See <a href="Tool_Acquisition_HOWTO" class="wikilink"
-title="Tool Acquisition HOWTO">Tool Acquisition HOWTO</a>
+See [Tool Acquisition HOWTO](Tool-Acquisition-HOWTO)

@@ -24,7 +24,5 @@ algorithm, power setting, and line interval (scan gap). For those
 curious the people in the photos are just from random public domain
 images.
 
-<a href="Category:Project" class="wikilink"
-title="Category:Project">Category:Project</a>
-<a href="Category:Laser" class="wikilink"
-title="Category:Laser">Category:Laser</a>
+Category:Project
+Category:Laser

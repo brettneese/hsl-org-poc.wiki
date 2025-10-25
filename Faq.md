@@ -120,7 +120,7 @@ with bigger issues on vision and direction and generally the Board take
 it upon themselves to sign for contracts on behalf of HeatSync and
 occasionally on behalf of themselves when for instance HeatSync's credit
 is insufficient. If a question or concern cannot be resolved by a
-member, <a href="Hosting" class="wikilink" title="host">host</a> or
+member, [host](Hosting) or
 station head, then please do not hesitate to reach out to the board of
 directors to solve the issue. Other problems, such as misconduct defined
 by our code of conduct, may be reported directly via email to conduct
@@ -140,7 +140,7 @@ forum for action.
 
 Anything you want! For more ideas, check out the main page of our
 website, and the
-<a href="Projects" class="wikilink" title="Projects">Projects</a> page
+[Projects](Projects) page
 on the wiki for a (possibly outdated) list of the projects various
 members are working on. Members are encouraged to document their work on
 the wiki and link back to that main page, but it's not a definite
@@ -167,8 +167,7 @@ to see if anyone has found what you are looking for.
 No big deal! If its a small hand tool or bit, place it in the broken
 tools bin. It is as of this writing a plastic bin placed near the first
 aid kit at the entry to the shop. Also notify the
-<a href="Operations_team" class="wikilink"
-title="station champions">station champions</a> and/or post it to the
+[station champions](Operations-team) and/or post it to the
 relevant Slack Channel or on the discussion group.
 
 # Q: Where do I park?

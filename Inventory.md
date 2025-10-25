@@ -24,7 +24,7 @@ projects manageable.
 # How can I tell which is which?
 
 Lab equipment should have an
-<a href="asset_tags" class="wikilink" title="asset tags">asset tags</a>.
+[asset tags](asset-tags).
 
 # Parking Passes
 

@@ -58,5 +58,4 @@ Some of the past classes that have been hosted;
 - [Jewelry Basics: Bead Loom
   Bracelets](https://guestlist.co/events/749334)
 
-<a href="Category:Jewelry" class="wikilink"
-title="Category:Jewelry">Category:Jewelry</a>
+Category:Jewelry

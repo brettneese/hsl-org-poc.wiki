@@ -28,8 +28,7 @@
 - Basic Members can receive cards when approved by a majority vote of
   members who already have card
   access[1](https://groups.google.com/forum/?fromgroups=#!topic/heatsynclabs/g9kfaaPkFpI)
-  at <a href="Hack_Your_Hackerspace" class="wikilink"
-  title="Hack your Hackerspace night">Hack your Hackerspace night</a>.
+  at [Hack your Hackerspace night](Hack-Your-Hackerspace).
   You may request someone else propose you get a card, or simply wait
   until someone proposes that you get a card. Proposing yourself for
   card access is not permitted.

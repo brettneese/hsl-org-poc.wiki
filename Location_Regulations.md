@@ -39,5 +39,4 @@ To wit:
 - The whole process took maybe 20 minutes from when I walked in the
   door. I was impressed with the speed and professionalism.
 
-<a href="Category:Location" class="wikilink"
-title="Category:Location">Category:Location</a>
+Category:Location

@@ -5,12 +5,10 @@ Mesa. I threw the following together as one concept of how that might
 work.
 
 I added a hypothetical
-<a href="Ten_Thousand_Foot_Layout_Concept" class="wikilink"
-title="Ten Thousand Foot Layout Concept">Ten Thousand Foot Layout
-Concept</a>.
+[Ten Thousand Foot Layout
+Concept](Ten-Thousand-Foot-Layout-Concept).
 
-See Also: <a href="New_Space_Noodling_2020" class="wikilink"
-title="New Space Noodling 2020">New Space Noodling 2020</a>
+See Also: [New Space Noodling 2020](New-Space-Noodling-2020)
 
 # Investors
 

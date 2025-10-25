@@ -78,10 +78,9 @@ disassembly/washing
 
 ## Design
 
-<a href="EPEM_Source_Code" class="wikilink"
-title="EPEM Source Code">EPEM Source Code</a>
-<a href="EPEM_Schematics" class="wikilink" title="EPEM Schematics">EPEM
-Schematics</a>
+[EPEM Source Code](EPEM-Source-Code)
+[EPEM
+Schematics](EPEM-Schematics)
 
 ## Links
 

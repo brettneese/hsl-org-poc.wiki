@@ -22,17 +22,14 @@ wondered what was holding us back. We decided to join in on the fun.
 
 - Be sure to fill out a [waiver](https://forms.gle/zss1bJSN7ocKQudz6)
 - If you want to donate
-  <a href="Membership_Guidelines#Membership_Guidelines" class="wikilink"
-  title="memberships">memberships</a> are an option
+  [memberships](Membership-Guidelines#Membership-Guidelines) are an option
 - Here's a direct link to [member sign
   up](https://members.heatsynclabs.org/users/sign_up)
 - Regardless of membership come to
-  <a href="Hack_Your_Hackerspace" class="wikilink"
-  title="Hack Your Hackerspace">Hack Your Hackerspace</a> (HYH) and get
+  [Hack Your Hackerspace](Hack-Your-Hackerspace) (HYH) and get
   an orientation
 - If you can't make HYH read through the
-  <a href="Walk_Through_Orientation" class="wikilink"
-  title="Walk Through Orientation">Walk Through Orientation</a> page
+  [Walk Through Orientation](Walk-Through-Orientation) page
 - As soon as you are a paying member you can ask any current member for
   help getting a box or your locker set up
 
@@ -55,7 +52,7 @@ visit the physical location, you are likely to be met with the chaos
 that happens as people get things done. The Lab is mostly a place to go
 and work on things. There is no paid staff, there is no one whose job it
 is to sit and greet people coming in the door (front or back). There is
-a <a href="Hosting" class="wikilink" title="host">host</a>, a person who
+a [host](Hosting), a person who
 has opened the lab to the public. They may sometimes wear a captain's
 hat, but mostly they look like everyone else there, working on some
 project, or talking to some other new person who beat you in the door by
@@ -82,8 +79,7 @@ get to help people learn about tools and turn their dreams into reality,
 while spending time with other people who think that is a good idea.
 
 There are lots of ways to help. You can assist with one of our classes,
-<a href="Hosting" class="wikilink"
-title="hosting and co-hosting">hosting and co-hosting</a> open hours,
+[hosting and co-hosting](Hosting) open hours,
 work on improving the workstations, be here and help create a positive
 social vibe, become an instructor and teach a class, help with
 bookkeeping and administration, write instructional docs, or post
@@ -91,12 +87,11 @@ sections like this on the wiki. I'm doing it right now. :)
 
 Those are just examples. Ask around and find out what else you can help
 with. Or come up with your own ideas and bring them up at
-<a href="Hack_Your_Hackerspace" class="wikilink"
-title="Hack Your Hackerspace">Hack Your Hackerspace</a>. We want to help
+[Hack Your Hackerspace](Hack-Your-Hackerspace). We want to help
 you find a fulfilling path here at HeatSync Labs.
 
 To learn more take a look at our wiki page on
-<a href="Joining_In" class="wikilink" title="Joining_In">Joining_In</a>.
+[Joining_In](Joining-In).
 
 ## Stuff at the Lab
 
@@ -119,4 +114,4 @@ on.
 ## More Questions?
 
 If you have more questions, see the
-<a href="Faq" class="wikilink" title="FAQ">FAQ</a>
+[FAQ](Faq)

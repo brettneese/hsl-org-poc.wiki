@@ -15,5 +15,4 @@ encryption is objectively good.
 - Can be renewed for free at any time.
 - Automation is a core toolkit objective.
 
-<a href="Category:Sysadmin_Tutorials" class="wikilink"
-title="Category:Sysadmin_Tutorials">Category:Sysadmin_Tutorials</a>
+Category:Sysadmin_Tutorials

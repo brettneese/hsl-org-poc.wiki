@@ -1,6 +1,6 @@
 <figure>
 <img src="kodama.jpg" title="File:kodama.jpg" />
-<figcaption><a href="File:kodama.jpg">File:kodama.jpg</a></figcaption>
+<figcaption>[File:kodama.jpg](File:kodama.jpg)</figcaption>
 </figure>
 
 I started this project on a whim as I've always had a keen interest in

@@ -4,7 +4,7 @@ __TOC__
 
 </div>
 
-Return to <a href="UAS" class="wikilink" title="UAS">UAS</a>
+Return to [UAS](UAS)
 
 ## Avionics
 

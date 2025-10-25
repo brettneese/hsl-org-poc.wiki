@@ -44,5 +44,4 @@ and doesn't think today is when I set that.
 The one thing not available with the spreadsheet solution is getting
 reminders when you are scheduled to host.
 
-<a href="Category:Project" class="wikilink"
-title="Category:Project">Category:Project</a>
+Category:Project

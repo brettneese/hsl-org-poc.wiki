@@ -5,8 +5,7 @@ polycarbonate or petg (also known as bivac and which may also allow for
 no predrying). Several people have recommended locating scrap from sign
 shops (like for sale signs and such) as those are made out of
 polystyrene. See the
-<a href="Local_Resources#Polystyrene_Sheets" class="wikilink"
-title="Local_Resources#Polystyrene_Sheets">Local_Resources#Polystyrene_Sheets</a>
+[Local_Resources#Polystyrene_Sheets](Local-Resources#Polystyrene-Sheets)
 page for vendors who are willing to do small quantity walk in purchases.
 
 # Process

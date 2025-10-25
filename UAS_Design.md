@@ -4,7 +4,7 @@ __TOC__
 
 </div>
 
-Return to <a href="UAS" class="wikilink" title="UAS">UAS</a>
+Return to [UAS](UAS)
 
 ## Architecture
 
@@ -80,8 +80,7 @@ landing?)
 ## Software Design
 
 How they system is layout in software.
-<a href="UAS_Design_Software" class="wikilink"
-title="UAS/Design/Software">UAS/Design/Software</a>
+[UAS/Design/Software](UAS-Design-Software)
 
 # See Also
 

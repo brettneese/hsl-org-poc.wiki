@@ -100,8 +100,8 @@ Phoenix, AZ 85034
 ### Laser Engraving / Cutting
 
 Remember HeatSync has its own
-<a href="Laser_Cutter" class="wikilink" title="Laser Cutter">Laser
-Cutter</a> too!
+[Laser
+Cutter](Laser-Cutter) too!
 
 #### ITC Manufacturing
 
@@ -149,7 +149,7 @@ Might have better turnaround than Whitley, located in Phoenix.
 
 Great pricing, Cliff was my top choice for waterjetting because he was
 eager, flexible, and cheap.
---<a href="User:Will" class="wikilink" title="Will">Will</a> 22:00, 16
+--[Will](User:Will) 22:00, 16
 October 2009 (UTC)
 
 - cliff@whitleymachine.com

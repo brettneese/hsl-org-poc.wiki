@@ -1,5 +1,5 @@
 Download here:
-![<File:parkingticket.pdf>](parkingticket.pdf "File:parkingticket.pdf")
+![<File:parkingticket.pdf>](/files/parkingticket.pdf "parkingticket.pdf")
 
 Used for marking property within the lab that has been abandoned, so its
 owners are notified and have a chance to fix the situation before stuff

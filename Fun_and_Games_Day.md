@@ -32,5 +32,4 @@ Challenge](https://guestlist.co/events/736986) on 02/19/2023. The
 intention was to create files for projects we could then turn around and
 use during Fun and Games Day. There were not many people signed up.
 
-<a href="Category:Events" class="wikilink"
-title="Category:Events">Category:Events</a>
+Category:Events

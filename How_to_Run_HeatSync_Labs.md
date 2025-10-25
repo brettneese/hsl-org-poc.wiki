@@ -10,23 +10,21 @@ The role of the Board of HeatSync Labs has three parts:
 <!-- -->
 
 - Current
-  <a href="Board_Members" class="wikilink" title="Board Members">Board
-  Members</a>
+  [Board
+  Members](Board-Members)
 - Elections: October, with November transition.
 
 ## Everyone
 
 - Try to be physically at the lab as often as possible
 - Specifically be at the lab for
-  <a href="Hack_Your_Hackerspace" class="wikilink"
-  title="Hack Your Hackerspace">Hack Your Hackerspace</a> night
+  [Hack Your Hackerspace](Hack-Your-Hackerspace) night
 - Convert strangers into members
 - Serve on committees
 - Fund raise
 - Promote HeatSync
 - Ensure that the charitable purpose of our 501(c)3 is upheld. (See our
-  <a href="501(c)3_Filings" class="wikilink"
-  title="501(c)3 Filings">501(c)3 Filings</a>)
+  [501(c)3 Filings](501(c)3-Filings))
 
 ## Champion
 
@@ -41,7 +39,7 @@ The role of the Board of HeatSync Labs has three parts:
   people, to partners, getting and keeping contacts)
 - Be:
   - Present for most events
-  - <a href="Hosting" class="wikilink" title="Host">Host</a>/life of the
+  - [Host](Hosting)/life of the
     party
   - a Leader
   - able to understand/track all aspects of HeatSync

@@ -24,7 +24,7 @@ contribute back by helping restock things that are running low.'''
 
 <figure>
 <img src="HP8116.jpg" title="File:HP8116.jpg" />
-<figcaption><a href="File:HP8116.jpg">File:HP8116.jpg</a></figcaption>
+<figcaption>[File:HP8116.jpg](File:HP8116.jpg)</figcaption>
 </figure>
 
 <figure>

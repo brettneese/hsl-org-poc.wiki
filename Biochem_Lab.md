@@ -35,5 +35,4 @@ List needed
   in the Jewelry Station which can be used and put back there.
   [manual](https://www.proequip.com/wp-content/uploads/2019/10/Bransonic_manual_1200-2200-3200-5200-8200.pdf)
 
-<a href="Category:Biochem_Lab" class="wikilink"
-title="Category:Biochem Lab">Category:Biochem Lab</a>
+Category:Biochem Lab

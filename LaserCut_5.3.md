@@ -1,8 +1,7 @@
 The software for the laser cutter is usable, but certainly not a best
 case scenario. The software is tied to the motherboard of the machine
 which is OEM'ed from another company. Our machine has the
-<a href=":File:MPC6515_Manual-2.pdf" class="wikilink"
-title="MPC6515 Motion Controller">MPC6515 Motion Controller</a> from
+MPC6515 Motion Controller from
 Leetro, as do most of the laser machines out of China apparently. This
 board is tied to the LaserCut software (and Corel and Autocad drivers
 which utilize it) This is btw why all laser cutters out of China use
@@ -53,8 +52,6 @@ and documentation in english making them a good resource.
 
 # Manuals
 
-- <a href=":File:MPC6515_Manual-2.pdf" class="wikilink"
-  title="MPC6515 Motion Controller">MPC6515 Motion Controller</a>
+- MPC6515 Motion Controller
 
-<a href="Category:Laser" class="wikilink"
-title="Category:Laser">Category:Laser</a>
+Category:Laser

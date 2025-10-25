@@ -19,5 +19,4 @@ title="File:arcade_control_open.jpg" />
 href="File:arcade_control_open.jpg">File:arcade_control_open.jpg</a></figcaption>
 </figure>
 
-<a href="Category:WoodShop" class="wikilink"
-title="Category:WoodShop">Category:WoodShop</a>
+Category:WoodShop

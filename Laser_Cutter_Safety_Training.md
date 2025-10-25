@@ -8,7 +8,5 @@ Seems wrong that these were red links. Will need to be updated.
 5.  If you need to suspend your job quickly, raise the hood. Cutting
     will resume when you lower the hood.
 
-<a href="Category:Laser" class="wikilink"
-title="Category:Laser">Category:Laser</a>
-<a href="Category:High_Priority" class="wikilink"
-title="Category:High Priority">Category:High Priority</a>
+Category:Laser
+Category:High Priority

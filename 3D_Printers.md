@@ -79,5 +79,4 @@ On our **\#3d-printing** Slack Channel; on the top tabs you should be
 able to see the most up to date notes on all our printers. There are 2
 tabs; **Printer Notes** and **Printer Repair Notes**
 
-<a href="Category:3D-Printing" class="wikilink"
-title="Category:3D-Printing">Category:3D-Printing</a>
+Category:3D-Printing

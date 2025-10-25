@@ -6,7 +6,7 @@ There needs to be a way to track HSL assets. This is helpful for a
 number of reasons:
 
 - Helps with managing
-  <a href="Inventory" class="wikilink" title="Inventory">Inventory</a>
+  [Inventory](Inventory)
 - Allows us to document donations and any restrictions on usage/disposal
 - Potentially document the life-cycle of items
 

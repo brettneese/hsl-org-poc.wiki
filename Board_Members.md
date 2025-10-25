@@ -24,8 +24,8 @@ e-mail using board {at} heatsynclabs.org.
 If you are interested in how these people got to be on the board, look
 at this page:
 
-- <a href="Board_Elections" class="wikilink" title="Board Elections">Board
-  Elections</a>
+- [Board
+  Elections](Board-Elections)
 
 ## Past Board Members Since 2022
 

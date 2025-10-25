@@ -8,8 +8,7 @@ to hell quickly.
   - Tools they want to use, projects they want to build, classes they
     want to take
   - Discuss ways they may want to volunteer and mention
-    <a href="Hosting#Co-Hosting" class="wikilink"
-    title="co-hosting">co-hosting</a> as a good entry point
+    [co-hosting](Hosting#Co-Hosting) as a good entry point
 - Let this help guide the discussion
 - Recap these points at the end
 
@@ -17,13 +16,11 @@ to hell quickly.
 
 - Encourage new members to be familiar with the following;
   - Wiki;
-    <a href="Main_Page" class="wikilink" title="Main Page">Main Page</a>,
-    <a href="Bylaws" class="wikilink" title="Bylaws">Bylaws</a>,
-    <a href="Faq" class="wikilink" title="Faq">Faq</a>
-  - <a href="Bylaws#CODE_OF_CONDUCT" class="wikilink"
-    title="Code of Conduct">Code of Conduct</a>
-  - <a href="Liability_Waiver" class="wikilink"
-    title="Liability Waiver">Liability Waiver</a>
+    [Main Page](Main-Page),
+    [Bylaws](Bylaws),
+    [Faq](Faq)
+  - [Code of Conduct](Bylaws#CODE-OF-CONDUCT)
+  - [Liability Waiver](Liability-Waiver)
 
 ## Safety
 
@@ -90,8 +87,7 @@ to hell quickly.
 
 ## Hack Your Hackerspace Meetings
 
-- <a href="Hack_Your_Hackerspace" class="wikilink"
-  title="Hack Your Hackerspace">Hack Your Hackerspace</a> is when our
+- [Hack Your Hackerspace](Hack-Your-Hackerspace) is when our
   community gets together to improve the space and clean up.
   - The 2nd Thursday 7pm each month and 4th Saturday each month.
 - To make proposals, just send an email to the google group with the

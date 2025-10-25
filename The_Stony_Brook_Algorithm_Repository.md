@@ -11,6 +11,5 @@ Great resource!
 [The Stony Brook Algorithm
 Repository](http://www.cs.sunysb.edu/~algorith/)
 
-<a href="Category:Programming_Tutorials" class="wikilink"
-title="Category:Programming Tutorials">Category:Programming
-Tutorials</a>
+Category:Programming
+Tutorials

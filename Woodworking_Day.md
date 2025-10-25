@@ -12,8 +12,8 @@ everyone interested in woodworking.
 
 Come out if you want to use or learn more about a specific woodworking
 tool. See our list of
-<a href="WoodShop#Tools" class="wikilink" title="wood shop tools.">wood
-shop tools.</a>
+[wood
+shop tools.](WoodShop#Tools)
 
 Some tools require a checkout process or class to use them on your own.
 This will be a good time to get checked out on most of the woodworking
@@ -26,7 +26,5 @@ may be interested please reach out. See this [volunteermatch
 page](https://www.volunteermatch.org/search/opp3763191.jsp) with more
 info.
 
-<a href="Category:Events" class="wikilink"
-title="Category:Events">Category:Events</a>
-<a href="Category:WoodShop" class="wikilink"
-title="Category:WoodShop">Category:WoodShop</a>
+Category:Events
+Category:WoodShop

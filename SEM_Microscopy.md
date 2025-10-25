@@ -2,7 +2,7 @@
 <http://hsl-sem.tumblr.com/=>
 
 __TOC__
-![](SEM_sketch,_brainstorming.jpg "SEM_sketch,_brainstorming.jpg") \]\]
+![](/files/SEM_sketch,_brainstorming.jpg "SEM_sketch,_brainstorming.jpg") \]\]
 
 <figure>
 <img src="560px-Schema_MEB_(en).svg.png"
@@ -141,8 +141,7 @@ managed to figure out how to get a useful reading out of it. It still
 has some weird parts that we need to figure out in order to correlate
 against a known vacuum level, but for now we have a relative baseline
 established of
-<a href="Special:Contributions_198.207.0.5" class="wikilink"
-title="198.207.0.5">198.207.0.5</a>1 Torr. Looks like we have a bit of
+198.207.0.51 Torr. Looks like we have a bit of
 leakage from the hose connections at the moment.
 
 ### Feb 21st

@@ -6,15 +6,13 @@
 
 ## Overview
 
-HeatSync Labs has an **<a href="Large_80W_Laser" class="wikilink"
-title="80 Watt Laser Cutter">80 Watt Laser Cutter</a>** and
-**<a href="Mini_60W_Laser" class="wikilink"
-title="60 Watt Laser Cutter">60 Watt Laser Cutter</a>**. You must be
+HeatSync Labs has an **[80 Watt Laser Cutter](Large-80W-Laser)** and
+**[60 Watt Laser Cutter](Mini-60W-Laser)**. You must be
 certified to use the laser cutter on your own.
 
 As you have questions using the laser please consider using our
-**<a href="Laser_FAQ" class="wikilink" title="Laser FAQ page">Laser FAQ
-page</a>**. By having a single searchable page things will be easier for
+**[Laser FAQ
+page](Laser-FAQ)**. By having a single searchable page things will be easier for
 everyone.
 
 If there are problems that cause the laser not to be safe to use;
@@ -23,8 +21,8 @@ it's out of order. Then post on Slack in the laser channel about the
 problem.
 
 The
-<a href=":Category:Laser" class="wikilink" title="Laser Category">Laser
-Category</a> page lists all articles on our wiki about the laser
+Laser
+Category page lists all articles on our wiki about the laser
 cutters. Some may be outdated.
 
 ## Expectations
@@ -46,11 +44,9 @@ training class. Here are some highlights.
 Some of the current and past events for the laser cutter:
 
 - Laser Certification on the 4th Friday every month.
-- <a href="Monthly_Laser_Meetup" class="wikilink"
-  title="Laser Meetup">Laser Meetup</a> 1st Sunday of every month
+- [Laser Meetup](Monthly-Laser-Meetup) 1st Sunday of every month
   05/07/2023 thru 01/05/2025
-- <a href="Build-A-Bot" class="wikilink"
-  title="Build-A-Bot series">Build-A-Bot series</a>
+- [Build-A-Bot series](Build-A-Bot)
 - [Laser Cut Box Making](https://guestlist.co/events/712497)
 - [Laser Engraved Stamp Making](https://guestlist.co/events/723270)
 - [Young Maker Laser Portraits](https://guestlist.co/events/741495)
@@ -59,5 +55,4 @@ Some of the current and past events for the laser cutter:
 - [Snowflake Earring Making](https://guestlist.co/events/733125)
 - [LaserCut 5.3 Hands-On Class](https://guestlist.co/events/743007)
 
-<a href="Category:Laser" class="wikilink"
-title="Category:Laser">Category:Laser</a>
+Category:Laser

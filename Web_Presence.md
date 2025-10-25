@@ -77,8 +77,7 @@ MediaWiki 1.19 (ca 2012)
 Bushman, Summer 2022
 
 - Bob's first pass, from long ago:
-  <a href="MediaWiki_On_Lightsail" class="wikilink"
-  title="MediaWiki_On_Lightsail">MediaWiki_On_Lightsail</a>
+  [MediaWiki_On_Lightsail](MediaWiki-On-Lightsail)
 - More recent pass by Bob, on his own stuff: [MediaWiki
   Install](https://wiki.traxel.com/index.php/MediaWiki_Install)
 - ~~Bob's current attempt: [MediaWiki on
@@ -166,8 +165,8 @@ pass-through to AWS.
 <td><p>Notes</p></td>
 </tr>
 <tr>
-<td><p><a href="https://aquatis.host/">Aquatis</a></p></td>
-<td><p><a href="https://aquatis.host/kvm-hosting/">KVM - 2G</a></p></td>
+<td><p>[Aquatis](https://aquatis.host/)</p></td>
+<td><p>[KVM - 2G](https://aquatis.host/kvm-hosting/)</p></td>
 <td><p>$5.00</p></td>
 <td><p>2 Cores</p></td>
 <td><p>2 GB</p></td>
@@ -177,8 +176,8 @@ pass-through to AWS.
 month-to-month</p></td>
 </tr>
 <tr>
-<td><p><a href="https://www.interserver.net/">Interserver</a></p></td>
-<td><p><a href="https://www.interserver.net/vps/">VPS 1</a></p></td>
+<td><p>[Interserver](https://www.interserver.net/)</p></td>
+<td><p>[VPS 1](https://www.interserver.net/vps/)</p></td>
 <td><p>$6.00</p></td>
 <td><p>1 Core</p></td>
 <td><p>2 GB</p></td>
@@ -214,10 +213,10 @@ Privacy</a></p>
 breaks the "do business with small local businesses" argument.</p></td>
 </tr>
 <tr>
-<td><p><a href="https://aws.amazon.com/lightsail/">Amazon
-Lightsail</a></p></td>
-<td><p><a href="https://aws.amazon.com/lightsail/pricing/">Virtual
-Server 3</a></p></td>
+<td><p>[Amazon
+Lightsail](https://aws.amazon.com/lightsail/)</p></td>
+<td><p>[Virtual
+Server 3](https://aws.amazon.com/lightsail/pricing/)</p></td>
 <td><p>$10.00</p></td>
 <td><p>1 Core</p></td>
 <td><p>2 GB</p></td>
@@ -226,20 +225,20 @@ Server 3</a></p></td>
 <td></td>
 </tr>
 <tr>
-<td><p><a href="https://www.ndchost.com/">NDCHost</a></p></td>
-<td><p><a href="https://www.ndchost.com/cloud-servers/">Cloud Server
-#2</a></p></td>
+<td><p>[NDCHost](https://www.ndchost.com/)</p></td>
+<td><p>[Cloud Server
+#2](https://www.ndchost.com/cloud-servers/)</p></td>
 <td><p>$10.00</p></td>
 <td><p>1 Cores</p></td>
 <td><p>2 GB</p></td>
 <td><p>50 GB SSD</p></td>
 <td><p>2 TB</p></td>
-<td><p><a href="https://certbot.eff.org/hosting_providers/">Listed on
-EFF</a> as having full support for CertBot.</p></td>
+<td><p>[Listed on
+EFF](https://certbot.eff.org/hosting_providers/) as having full support for CertBot.</p></td>
 </tr>
 <tr>
-<td><p><a href="https://console.cloud.google.com/">Google
-Cloud</a></p></td>
+<td><p>[Google
+Cloud](https://console.cloud.google.com/)</p></td>
 <td><p><a
 href="https://console.cloud.google.com/marketplace/details/click-to-deploy-images/lamp">LAMP
 Stack</a></p></td>
@@ -252,8 +251,8 @@ Stack</a></p></td>
 LAMP - bare Linux instances are $25.95</p></td>
 </tr>
 <tr>
-<td><p><a href="https://www.hostinger.com/">Hostinger</a></p></td>
-<td><p><a href="https://www.hostinger.com/vps-hosting">VPS2</a></p></td>
+<td><p>[Hostinger](https://www.hostinger.com/)</p></td>
+<td><p>[VPS2](https://www.hostinger.com/vps-hosting)</p></td>
 <td><p>$12.99</p></td>
 <td><p>2 Cores</p></td>
 <td><p>2 GB</p></td>
@@ -278,9 +277,9 @@ supposedly we get $2500/year for free (since we're a 501c3? ref: Jot
 Powers)</p></td>
 </tr>
 <tr>
-<td><p><a href="https://www.spryservers.net/">Spry</a></p></td>
-<td><p><a href="https://www.spryservers.net/vps">SSD KVM
-Milli</a></p></td>
+<td><p>[Spry](https://www.spryservers.net/)</p></td>
+<td><p>[SSD KVM
+Milli](https://www.spryservers.net/vps)</p></td>
 <td><p>$20.00</p></td>
 <td><p>2 Cores</p></td>
 <td><p>2 GB</p></td>

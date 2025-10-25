@@ -12,7 +12,7 @@
     person fits in the community, what projects they work on, what
     service they've done, and how they hold our values.
 - Login to
-  <a href="hsl-access" class="wikilink" title="hsl-access">hsl-access</a>
+  [hsl-access](hsl-access)
   via SSH
 - Run minicom
   - If you haven't set your settings yet, it must be /dev/ttyUSB0 57600
@@ -43,7 +43,7 @@
     255 ("no access") instead of 1 ("full access") or vice versa.
     - I.e.: 9 255 a1b2c3d4 John Smith
 - Login to
-  <a href="hsl-access" class="wikilink" title="hsl-access">hsl-access</a>
+  [hsl-access](hsl-access)
   via SSH
 - Run minicom
   - If you haven't set your settings yet, it must be /dev/ttyUSB0 57600

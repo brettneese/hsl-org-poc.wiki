@@ -3,8 +3,8 @@
 Monthly Laser Meetup **was** on the First Sunday of the month between
 10:00 AM and 2:00 PM. from 05/07/2023 until 01/07/2025
 
-See <a href="Laser_Cutters" class="wikilink" title="Laser Cutters">Laser
-Cutters</a> page for more info about HeatSync Labs Laser Cutters.
+See [Laser
+Cutters](Laser-Cutters) page for more info about HeatSync Labs Laser Cutters.
 
 ## Event Description
 
@@ -29,7 +29,5 @@ training that covers a lot of safety and more details about the proper
 usage and problems you may encounter. More into about the [Laser
 Certification](https://wiki.heatsynclabs.org/wiki/Laser_FAQ#Laser_Certification)
 
-<a href="Category:Laser" class="wikilink"
-title="Category:Laser">Category:Laser</a>
-<a href="Category:Events" class="wikilink"
-title="Category:Events">Category:Events</a>
+Category:Laser
+Category:Events

@@ -169,5 +169,4 @@ crosscut and bevel cuts.
 
 ## Glue Up
 
-<a href="Category:WoodShop" class="wikilink"
-title="Category:WoodShop">Category:WoodShop</a>
+Category:WoodShop

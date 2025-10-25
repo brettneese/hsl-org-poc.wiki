@@ -1,1 +1,1 @@
-1.  REDIRECT <a href="Press" class="wikilink" title="Press">Press</a>
+1.  REDIRECT [Press](Press)

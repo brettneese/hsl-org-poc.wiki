@@ -18,5 +18,4 @@ alt="laser-cut-bag-meatspace.jpg" />
 title="laser-cut-leather-bag-pattern.png" width="200"
 alt="laser-cut-leather-bag-pattern.png" />
 
-<a href="Category:Laser" class="wikilink"
-title="Category:Laser">Category:Laser</a>
+Category:Laser

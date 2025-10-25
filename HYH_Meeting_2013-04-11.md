@@ -41,7 +41,5 @@
 - Replacing Kalil fridge by Will - withdrawn as it seems we are
   currently using Kalil's services.
 
-<a href="Category:HYH" class="wikilink"
-title="Category:HYH">Category:HYH</a>
-<a href="Category:Meetings" class="wikilink"
-title="Category:Meetings">Category:Meetings</a>
+Category:HYH
+Category:Meetings

@@ -55,20 +55,18 @@ This are some interesting, potentially practical uses:
 ## Design
 
 See
-<a href="UAS_Design" class="wikilink" title="UAS/Design">UAS/Design</a>
+[UAS/Design](UAS-Design)
 
 ## Implementation
 
-- Hardware <a href="UAS_Initial_BOM" class="wikilink"
-  title="UAS/Initial_BOM">UAS/Initial_BOM</a>
-- Software <a href="UAS_Software" class="wikilink"
-  title="UAS/Software">UAS/Software</a>
+- Hardware [UAS/Initial_BOM](UAS-Initial-BOM)
+- Software [UAS/Software](UAS-Software)
 
 #### Assumptions
 
 ## Developers Notes
 
-- <a href="UAS_Notes" class="wikilink" title="UAS/Notes">UAS/Notes</a>
+- [UAS/Notes](UAS-Notes)
 
 # See Also
 

@@ -1,7 +1,6 @@
 This first picture is just a screenshot of the woodshop Sketchup model.
 
-See Also: <a href="Sander_Dust_Collector" class="wikilink"
-title="Sander Dust Collector">Sander Dust Collector</a>
+See Also: [Sander Dust Collector](Sander-Dust-Collector)
 
 ------------------------------------------------------------------------
 

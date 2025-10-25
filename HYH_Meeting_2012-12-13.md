@@ -1,11 +1,9 @@
 This page was automatically copied from
-<a href="HYH_Meeting_Template" class="wikilink"
-title="HYH Meeting Template">HYH Meeting Template</a> by
-<a href="User:Phong" class="wikilink" title="User:Phong">User:Phong</a>.
+[HYH Meeting Template](HYH-Meeting-Template) by
+[User:Phong](User:Phong).
 If you would like to change the structure of how future meetings
 perform, please make any modifications to
-<a href="HYH_Meeting_Template" class="wikilink"
-title="HYH Meeting Template">HYH Meeting Template</a>. If you would like
+[HYH Meeting Template](HYH-Meeting-Template). If you would like
 to propose something at the next meeting, bring it up on the mailing
 list with "PROPOSAL:" in the subject line and Phong will add it to the
 next meeting's agenda.
@@ -60,7 +58,5 @@ next meeting's agenda.
 - Proposal by **Brian Aday**
 - 4 For/7 Against - **FAILED**
 
-<a href="Category:HYH" class="wikilink"
-title="Category:HYH">Category:HYH</a>
-<a href="Category:Meetings" class="wikilink"
-title="Category:Meetings">Category:Meetings</a>
+Category:HYH
+Category:Meetings

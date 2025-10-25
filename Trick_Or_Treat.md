@@ -33,5 +33,4 @@ faster.
 We could make stamp the back of the stickers with HeatSyncLabs.org and
 maybe something else upcoming.
 
-<a href="Category:Events" class="wikilink"
-title="Category:Events">Category:Events</a>
+Category:Events

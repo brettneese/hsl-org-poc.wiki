@@ -1,10 +1,9 @@
 # Overview
 
 This is the quick guide for the **Large 80W Laser Cutter**. See the
-<a href="Laser_Cutters" class="wikilink" title="Laser Cutters">Laser
-Cutters</a> page for more laser cutter information. For an even briefer
-guide see the <a href="Large_80W_Laser_Cheat_Sheet" class="wikilink"
-title="Cheat Sheet">Cheat Sheet</a>.
+[Laser
+Cutters](Laser-Cutters) page for more laser cutter information. For an even briefer
+guide see the [Cheat Sheet](Large-80W-Laser-Cheat-Sheet).
 
 ## Size
 
@@ -20,8 +19,7 @@ material will be too high and hit the cone of the laser.*
 These lists are not exhaustive. If your material is not on either list,
 ask first!
 
-- See the <a href="Laser_Material_Guidelines" class="wikilink"
-  title="Laser Material Guidelines">Laser Material Guidelines</a> for a
+- See the [Laser Material Guidelines](Laser-Material-Guidelines) for a
   list of materials and common speed and power settings.
 
 ## Operation
@@ -40,8 +38,8 @@ ask first!
 ### Start the software
 
 1.  Start the
-    <a href="LaserCut_5.3" class="wikilink" title="LaserCut 5.3">LaserCut
-    5.3</a>
+    [LaserCut
+    5.3](LaserCut-5.3)
     1.  Communication Problem?
         1.  Click download to regain communication
         2.  Save work
@@ -55,13 +53,13 @@ ask first!
 
 1.  Create your design
     1.  For more detailed discussion, checkout
-        <a href="Inkscape" class="wikilink" title="Inkscape">Inkscape</a>
+        [Inkscape](Inkscape)
 2.  Shapes, Text, Graphics
     1.  Use
-        <a href="LaserCut_5.3" class="wikilink" title="LaserCut 5.3">LaserCut
-        5.3</a> for simple work, or
+        [LaserCut
+        5.3](LaserCut-5.3) for simple work, or
     2.  Import from Adobe Illustrator,
-        <a href="Inkscape" class="wikilink" title="Inkscape">Inkscape</a>,
+        [Inkscape](Inkscape),
         Corel, AutoCad, etc
         1.  Note that LaserCut can't handle SVG files, you'll need DXF
             instead.
@@ -86,12 +84,11 @@ ask first!
 2.  Position material in center of bed (use squaring blocks if
     necessary)
 
-- <a href="Laser_Focus" class="wikilink" title="Focus the laser">Focus the
-  laser</a>
+- [Focus the
+  laser](Laser-Focus)
 
-#### **If you run the head through the table hit the E-STOP and see <a href="Laser_Cutter_Emergency_Guidelines" class="wikilink"
-title="Laser Cutter Emergency Guidelines">Laser Cutter Emergency
-Guidelines</a>**
+#### **If you run the head through the table hit the E-STOP and see [Laser Cutter Emergency
+Guidelines](Laser-Cutter-Emergency-Guidelines)**
 
 ### Send your design to the laser
 
@@ -130,8 +127,7 @@ the machine control pad (lower right) and re-upload and try again.
 ### Safety
 
 1.  Remember your
-    <a href="Laser_Cutter_Safety_Training" class="wikilink"
-    title="Laser Cutter Safety Training">Laser Cutter Safety Training</a>
+    [Laser Cutter Safety Training](Laser-Cutter-Safety-Training)
     1.  Locate water spray bottle
     2.  Locate fire extinguisher
     3.  Most flare-ups will self-extinguish when the laser stops
@@ -207,5 +203,4 @@ the machine control pad (lower right) and re-upload and try again.
 
 - [Refresher video](https://www.youtube.com/watch?v=SC4RUOU0vTg)
 
-<a href="Category:Laser" class="wikilink"
-title="Category:Laser">Category:Laser</a>
+Category:Laser

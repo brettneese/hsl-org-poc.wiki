@@ -63,12 +63,10 @@ the event.
 ## Event Information Files
 
 Event Map:
-<a href="Media:Mar_Map.pdf" class="wikilink"
-title="Mar_Map.pdf">Mar_Map.pdf</a>
+[Mar_Map.pdf](Media:Mar-Map.pdf)
 
 Event Application:
-<a href="Media:PhoestivalVendorApp_FINAL.pdf" class="wikilink"
-title="PhoestivalVendorApp_FINAL.pdf">PhoestivalVendorApp_FINAL.pdf</a>
+[PhoestivalVendorApp_FINAL.pdf](Media:PhoestivalVendorApp-FINAL.pdf)
 
 ## Event Notes
 

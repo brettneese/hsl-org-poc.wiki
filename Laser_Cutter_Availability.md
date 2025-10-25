@@ -3,8 +3,8 @@
 ## HeatSync Labs
 
 We now have our own 100-watt laser! See the
-<a href="Laser_Cutter" class="wikilink" title="Laser Cutter">Laser
-Cutter</a> page for more info.
+[Laser
+Cutter](Laser-Cutter) page for more info.
 
 ## ASU Tempe
 

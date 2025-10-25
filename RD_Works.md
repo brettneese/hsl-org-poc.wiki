@@ -1,8 +1,8 @@
 We recommend using LightBurn instead for the
-<a href="Mini_60W_Laser" class="wikilink" title="Mini 60W Laser">Mini
-60W Laser</a>. This is the software that comes with the
-<a href="Mini_60W_Laser" class="wikilink" title="Mini 60W Laser">Mini
-60W Laser</a>. Eric had started documenting it, so I'm going to
+[Mini
+60W Laser](Mini-60W-Laser). This is the software that comes with the
+[Mini
+60W Laser](Mini-60W-Laser). Eric had started documenting it, so I'm going to
 translate that over to here.
 
 # Getting started
@@ -88,11 +88,10 @@ Press the origin key to set the starting point for the cut.
 
 Press the frame button to see where the cut will go. Much like Run Box
 from
-<a href="LaserCut_5.3" class="wikilink" title="LaserCut 5.3">LaserCut
-5.3</a>
+[LaserCut
+5.3](LaserCut-5.3)
 
 This will make send the laser on a rectangular path around all the parts
 in your design without cutting anything.
 
-<a href="Category:Laser" class="wikilink"
-title="Category:Laser">Category:Laser</a>
+Category:Laser

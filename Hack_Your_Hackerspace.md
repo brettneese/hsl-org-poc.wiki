@@ -2,8 +2,7 @@
 hackerspace. Check the [Event Calendar](http://www.heatsynclabs.org/) to
 confirm.
 
-Also see <a href=":Category:HYH" class="wikilink"
-title="Past/Upcoming HYH Agendas">Past/Upcoming HYH Agendas</a>
+Also see Past/Upcoming HYH Agendas
 
 HYH is the members' night to get stuff done around the space. It is not
 a discussion time, but a time when we gather to get things done and and
@@ -36,8 +35,7 @@ the lab, helping with community projects, and planning projects.
   discussion.
   - Member moderating the meeting picks a note taker before the meeting
     who pulls up the latest meeting's
-    <a href=":Category:HYH" class="wikilink"
-    title=":Category:HYH">:Category:HYH</a> page and displays it on the
+    :Category:HYH page and displays it on the
     projector.
   - If there's no quorum, the vote may be skipped or delayed until later
     in the meeting.
@@ -47,8 +45,7 @@ the lab, helping with community projects, and planning projects.
 - The second part is getting stuff done:
   - Clean/fix/replace/action everything.
   - New members can get their boxes, and do a
-    <a href="Walk_Through_Orientation" class="wikilink"
-    title="self guided orientation">self guided orientation</a> if no
+    [self guided orientation](Walk-Through-Orientation) if no
     volunteers give an orientation.
   - Review the collect your stuff shelf (aka lost and found), and the
     free stuff shelf. Removing old items from the lab into trash or
@@ -98,5 +95,4 @@ the lab, helping with community projects, and planning projects.
       clash with reality, and when it does so, it becomes nonsense.
       Don't make proposals that are nonsense.
 
-<a href="Category:HYH" class="wikilink"
-title="Category:HYH">Category:HYH</a>
+Category:HYH

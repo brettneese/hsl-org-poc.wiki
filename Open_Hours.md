@@ -23,9 +23,8 @@ projects that will require more that a few minutes to work on.
 ## Open Hours - Meaning for the Host
 
 Here are more ideas about
-<a href="Hosting" class="wikilink" title="Hosting">Hosting</a> and
-<a href="Hosting#Co-Hosting" class="wikilink"
-title="Co-Hosting">Co-Hosting</a>.
+[Hosting](Hosting) and
+[Co-Hosting](Hosting#Co-Hosting).
 
 In general hosting an open hours means: being there on time (or earlier)
 and leaving on time (or later - no earlier, unless somebody else covers

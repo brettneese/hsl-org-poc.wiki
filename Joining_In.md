@@ -20,8 +20,7 @@ page](https://www.heatsynclabs.org/).
 
 From simple tasks like taking out the trash, being a teacher's
 assistant, teaching your own class,
-<a href="Hosting#Co-Hosting" class="wikilink"
-title="Co-Hosting">Co-Hosting</a> the lab, there is a lot of work that
+[Co-Hosting](Hosting#Co-Hosting) the lab, there is a lot of work that
 keeps HeatSync Labs running. You'll get to enjoy the company of other
 hackers and have the ego boost of knowing you've done something good.
 And it doesn't just feel good - it has lasting health benefits as well,
@@ -31,8 +30,7 @@ and
 [Harvard](https://www.health.harvard.edu/blog/volunteering-may-be-good-for-body-and-mind-201306266428).
 
 To learn more about volunteering, come to a
-<a href="Hack_Your_Hackerspace" class="wikilink"
-title="Hack Your Hackerspace">Hack Your Hackerspace</a> meeting and
+[Hack Your Hackerspace](Hack-Your-Hackerspace) meeting and
 stick around afterwards to chat with some of our volunteer leaders. If
 you can't be here on a Thursday evening, talk to us through our [Google
 group](https://groups.google.com/forum/?fromgroups#!forum/heatsynclabs)
@@ -68,6 +66,5 @@ Tell us about it! Even our engagement drive itself is community driven.
 Talk to us on our [Google
 group](https://groups.google.com/forum/?fromgroups#!forum/heatsynclabs),
 [on Slack](http://bit.ly/hslslack), or at
-<a href="Hack_Your_Hackerspace" class="wikilink"
-title="Hack Your Hackerspace">Hack Your Hackerspace</a>. Help us find
+[Hack Your Hackerspace](Hack-Your-Hackerspace). Help us find
 new ways for people to join in!

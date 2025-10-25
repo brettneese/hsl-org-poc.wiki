@@ -1,7 +1,7 @@
 # Project Synopsis
 
 CURRENT STATUS: In pieces, check out
-<a href="Fakerbot" class="wikilink" title="Fakerbot">Fakerbot</a>
+[Fakerbot](Fakerbot)
 instead.
 
 We've been trying to brainstorm a good project idea that we can focus on
@@ -87,8 +87,7 @@ These are the parts we still need. Perhaps you can help?
 |  |  |  |
 |----|----|----|
 | **Item** | **US cost** | **Notes** |
-| <a href="Phoenix_RepRap_Printed_Parts" class="wikilink"
-title="Printed Parts">Printed Parts</a> | Free From Local Printer Community | Laser Cut, Rapid Prototyped, or Printed? |
+| [Printed Parts](Phoenix-RepRap-Printed-Parts) | Free From Local Printer Community | Laser Cut, Rapid Prototyped, or Printed? |
 | Misc - oil, box cutter blades, more? | ? | Lowes, Home Depot |
 | **Total** | **?** |  |
 |  |  |  |
@@ -125,7 +124,7 @@ Initial Build Done(ish)
 
 
 *Z-axis output issue fixed, now it just needs calibration.*
---<a href="User:Geekner" class="wikilink" title="Geekner">Geekner</a>
+--[Geekner](User:Geekner)
 08:46, 10 March 2010 (UTC)
 
 - We're having some jerky movements in the Z mechanical construction. We

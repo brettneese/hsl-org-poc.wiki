@@ -145,5 +145,4 @@ Putting them here for transparency.
 - Individual bins are 10 cm wide
 - There are 8 individual bins
 
-<a href="Category:Proposals" class="wikilink"
-title="Category:Proposals">Category:Proposals</a>
+Category:Proposals

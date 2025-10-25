@@ -60,8 +60,7 @@ ORGANIZATION
     Directors under the conditions described in Article II, Section 7.
     An officer may serve an unlimited number of terms.
 3.  Candidates for offices in the Board of Directors must be
-    <a href="Rules#Good_Standing" class="wikilink"
-    title="members in good standing">members in good standing</a> with
+    [members in good standing](Rules#Good-Standing) with
     these bylaws.
 4.  Elections for the offices of the Board of Directors shall take place
     at the first membership meeting of the month of October of the

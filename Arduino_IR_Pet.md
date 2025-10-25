@@ -30,7 +30,7 @@ resulting file structure should look like arduino\libraries\tone\tone.h
 
 <figure>
 <embed src="Tone.zip" title="File:Tone.zip" />
-<figcaption><a href="File:Tone.zip">File:Tone.zip</a></figcaption>
+<figcaption>[File:Tone.zip](File:Tone.zip)</figcaption>
 </figure>
 
 ## Code

@@ -1,6 +1,6 @@
 In this FAQ for the
-<a href="Laser_Cutters" class="wikilink" title="Laser Cutters">Laser
-Cutters</a> we will be listing all the questions people have and attempt
+[Laser
+Cutters](Laser-Cutters) we will be listing all the questions people have and attempt
 to answer them or link to answers. This will serve as a single
 searchable page for questions.
 
@@ -22,10 +22,10 @@ searchable page for questions.
 ## Q: Is the 80 W laser log accessible on both computers?
 
 - Both of them can be accessed from anywhere on the internet
-  <a href="Large_80W_Laser#Logs" class="wikilink" title="80W Logs">80W
-  Logs</a>, and
-  <a href="Mini_60W_Laser#Logs" class="wikilink" title="60W Logs">60W
-  Logs</a>.
+  [80W
+  Logs](Large-80W-Laser#Logs), and
+  [60W
+  Logs](Mini-60W-Laser#Logs).
 
 ## Q: How do I design a project for the laser cutter? OR What software do I use to design a project for the laser cutter?
 
@@ -82,12 +82,10 @@ searchable page for questions.
 
 ## Q: What materials can I cut or engrave with the laser?
 
-- The <a href="Laser_Material_Guidelines" class="wikilink"
-  title="Laser Material Guidelines">Laser Material Guidelines</a> wiki
+- The [Laser Material Guidelines](Laser-Material-Guidelines) wiki
   page aims to cover that.
 - There is also a growing collection of samples in the
-  <a href="Laser_Example_Book" class="wikilink"
-  title="Laser Example Book">Laser Example Book</a>. Please help us make
+  [Laser Example Book](Laser-Example-Book). Please help us make
   this book more useful.
 
 ## Q: Should I change the speed or the power?
@@ -119,14 +117,14 @@ damaging the lens.
 ## Q: What size material can I cut with the laser?
 
 - See here;
-  <a href="Large_80W_Laser#Size" class="wikilink" title="80W">80W</a>,
-  <a href="Mini_60W_Laser#Size" class="wikilink" title="60W">60W</a>.
+  [80W](Large-80W-Laser#Size),
+  [60W](Mini-60W-Laser#Size).
 
 ## Q: How thick of material can I cut?
 
 - This largely depends on the material. See the laser logs for the
-  <a href="Large_80W_Laser#Logs" class="wikilink" title="80W">80W</a>,
-  and <a href="Mini_60W_Laser#Size" class="wikilink" title="60W">60W</a>
+  [80W](Large-80W-Laser#Logs),
+  and [60W](Mini-60W-Laser#Size)
   for examples of what people cut. It lists the dimensions.
 
 ## Q: I'm at 100% for power and not cutting through; Should I use 2 passes to cut through my material or change my settings to go slower?
@@ -532,5 +530,4 @@ layer color options
   versions. Try LightBurn and if it works in LightBurn you may be able
   to export a working dxf for LaserCut 5.3.
 
-<a href="Category:Laser" class="wikilink"
-title="Category:Laser">Category:Laser</a>
+Category:Laser

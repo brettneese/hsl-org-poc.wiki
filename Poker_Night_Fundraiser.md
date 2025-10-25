@@ -78,6 +78,5 @@ you're interested in helping out with this feel free to print out the
 letter below to give to them so it looks official and they can know what
 we're about:
 
-<a href="Media:Fundraising_Letter.doc" class="wikilink"
-title="Fundraising Letter for Businesses">Fundraising Letter for
-Businesses</a>
+[Fundraising Letter for
+Businesses](Media:Fundraising-Letter.doc)

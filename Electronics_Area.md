@@ -1,7 +1,7 @@
 ## Area Details
 
 - Maintainer:
-  <a href="User:Rrix" class="wikilink" title="Ryan Rix">Ryan Rix</a>
+  [Ryan Rix](User:Rrix)
 - Location: Four benches in center-east of main floor
 
 ### Needs

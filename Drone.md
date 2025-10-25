@@ -1,1 +1,1 @@
-1.  REDIRECT <a href="UAS" class="wikilink" title="UAS">UAS</a>
+1.  REDIRECT [UAS](UAS)

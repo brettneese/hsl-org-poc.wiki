@@ -59,5 +59,4 @@ This class works as a solo class or as part of the Build-A-Bot series of
 classes. See this link for more details. If you aren't designing a robot
 you'll be able to pick from a list of ahead of the event.
 
-<a href="Category:Events" class="wikilink"
-title="Category:Events">Category:Events</a>
+Category:Events

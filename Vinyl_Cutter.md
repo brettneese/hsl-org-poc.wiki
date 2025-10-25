@@ -23,8 +23,7 @@ ask for help on Slack if you are new to it and need help.
 
 ## LaserPoint II
 
-- <a href="Using_the_vinyl_cutter" class="wikilink"
-  title="Using Sir-Cuts-A-Lot">Using Sir-Cuts-A-Lot</a>
+- [Using Sir-Cuts-A-Lot](Using-the-vinyl-cutter)
 - [LaserPoint II User
   Manual](https://uscutter.com/content/PDFs/LaserPointII_Manual_6_27_2016.pdf)
 - [Software: Sure Cuts A Lot
@@ -54,5 +53,4 @@ your material. Plenty of material online on usage.
 [Fancierstudio Heat press](https://www.amazon.com/dp/B0043H9FMU/) 15x15
 inch digital
 
-<a href="Category:Vinyl" class="wikilink"
-title="Category:Vinyl">Category:Vinyl</a>
+Category:Vinyl

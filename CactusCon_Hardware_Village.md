@@ -20,5 +20,4 @@ If you are interested in volunteering for the Soldering Village reach
 out to Robot Ambassador on Slack, or find the post on the discussion
 group.
 
-<a href="Category:Events" class="wikilink"
-title="Category:Events">Category:Events</a>
+Category:Events

@@ -2,8 +2,7 @@
 
 ### Local
 
-- <a href="Local_Resources#Electronics" class="wikilink"
-  title="Avanti Circuits">Avanti Circuits</a> - located in North
+- [Avanti Circuits](Local-Resources#Electronics) - located in North
   Phoenix. You have to buy a full board apx 18in x 24in for a few
   hundred dollars, but it's completely panelizable and customizable,
   they work for your business and will do rapid turnaround or weird
@@ -56,8 +55,7 @@ There are several options for home etching, but they all boil down to
 covering up the copper you DON'T want to take off, and bathing the rest
 in acid.
 
-- <a href="PCBLaserEtch" class="wikilink"
-  title="PCBLaserEtch">PCBLaserEtch</a> - using paint and a laser
+- [PCBLaserEtch](PCBLaserEtch) - using paint and a laser
   engraver
 - photo resist - using light to affix your pattern
 - heat transfer - using heat
@@ -71,8 +69,7 @@ in acid.
 
 ### Laser Process
 
-See also: <a href="Stencil_Etching" class="wikilink"
-title="Stencil Etching">Stencil Etching</a> -- for solder stencils.
+See also: [Stencil Etching](Stencil-Etching) -- for solder stencils.
 
 - Single-sided only unless you're very handy with a jig. This means
   single-sided copper board, too, unless you feel like wasting a bunch
@@ -117,7 +114,7 @@ title="Stencil Etching">Stencil Etching</a> -- for solder stencils.
   the paint dust back on the board and the copper reflection may damage
   the laser.
 - Clean up the paint dust using rubbing alcohol or water (not acetone)
-- Follow the <a href="#Etch" class="wikilink" title="Etch">Etch</a>
+- Follow the [Etch](#Etch)
   instructions below.
 
 ### Preparation
@@ -245,7 +242,7 @@ is merely added protection.
 
 ### Etch
 
-![](pcb_etched.jpg "pcb_etched.jpg") Some prefer using a sponge to apply
+![](/files/pcb_etched.jpg "pcb_etched.jpg") Some prefer using a sponge to apply
 the etchant. This is messy and slow, so we will use the submersion
 method. If you're interested in the sponge method, more information is
 at

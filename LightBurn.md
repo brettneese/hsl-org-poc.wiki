@@ -80,5 +80,4 @@ width="500" />
 <figcaption>lightburn-screen.jpg</figcaption>
 </figure>
 
-<a href="Category:Laser" class="wikilink"
-title="Category:Laser">Category:Laser</a>
+Category:Laser

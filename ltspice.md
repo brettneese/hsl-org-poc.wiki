@@ -9,6 +9,5 @@ Reported to run under Wine on linux
 
 [LTSpice](http://www.linear.com/designtools/software/)
 
-<a href="Category:Electronics_Utilities" class="wikilink"
-title="Category:Electronics Utilities">Category:Electronics
-Utilities</a>
+Category:Electronics
+Utilities

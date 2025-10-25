@@ -1,7 +1,7 @@
 ## Membership Guidelines
 
 The below is an overview, please see the
-<a href="Bylaws#MEMBERSHIP" class="wikilink" title="Bylaws">Bylaws</a>
+[Bylaws](Bylaws#MEMBERSHIP)
 page for important additional details!
 
 ### Eligibility
@@ -221,8 +221,8 @@ etiquette.
 
 - HeatSync Training required for use
 
-See <a href="Laser_Cutters" class="wikilink" title="Laser Cutters">Laser
-Cutters</a>
+See [Laser
+Cutters](Laser-Cutters)
 
 ### Metalworking Tools
 
@@ -343,12 +343,12 @@ wooden handles are readily available for common file sizes.</li>
 #### Mill
 
 **Main Article:
-<a href="Mini_Mill" class="wikilink" title="Mini Mill">Mini Mill</a>**
+[Mini Mill](Mini-Mill)**
 
 - Printable class handout:
-  ![<File:Heatsync_Labs_Milling_101.doc>](Heatsync_Labs_Milling_101.doc "File:Heatsync_Labs_Milling_101.doc")
+  ![<File:Heatsync_Labs_Milling_101.doc>](/files/Heatsync_Labs_Milling_101.doc "Heatsync_Labs_Milling_101.doc")
   - Complete class packet:
-    ![<File:Mill_Class_Packet.zip>](Mill_Class_Packet.zip "File:Mill_Class_Packet.zip")
+    ![<File:Mill_Class_Packet.zip>](/files/Mill_Class_Packet.zip "Mill_Class_Packet.zip")
 - Improve your skills: <http://techtv.mit.edu/genres/24-how-to/videos>
   (search the page for "mill")
 - Sample project:
@@ -405,7 +405,7 @@ the same mill and feed rate.</li>
 
 ### CNC Mill
 
-See <a href="CNC_Mill" class="wikilink" title="CNC Mill">CNC Mill</a>
+See [CNC Mill](CNC-Mill)
 HeatSync Training, or other formal training plus a basic HSL "test-out", required for use
 
 - Mill rules apply to CNC Mill
@@ -580,5 +580,4 @@ material is 7" and rectangular is 7" x 12".</li>
 - Don't use precision bits for rough work.
 - Don't use TiN (yellow) bits for Aluminum
 
-<a href="Category:Rules_and_Policies" class="wikilink"
-title="Category:Rules and Policies">Category:Rules and Policies</a>
+Category:Rules and Policies

@@ -12,6 +12,5 @@ the course and access most materials. No registration is required.
 
 [MIT 6002.x Course](https://6002x.mitx.mit.edu)
 
-<a href="Category:Electronics_Tutorials" class="wikilink"
-title="Category:Electronics Tutorials">Category:Electronics
-Tutorials</a>
+Category:Electronics
+Tutorials

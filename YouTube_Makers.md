@@ -128,5 +128,4 @@ deduplication)
   - Cool home-made toy mechanical projects by an automotive industrial
     designer/engineer​
 
-<a href="Category:Project_Tutorials" class="wikilink"
-title="Category:Project Tutorials">Category:Project Tutorials</a>
+Category:Project Tutorials

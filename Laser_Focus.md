@@ -18,14 +18,12 @@ the other.
             Do it to the side and try to slide it in so that head crash
             isn't as likely.
     4.  **If you run the head through the table hit the E-STOP and see
-        <a href="Laser_Cutter_Emergency_Guidelines" class="wikilink"
-        title="Laser Cutter Emergency Guidelines">Laser Cutter Emergency
-        Guidelines</a>**
+        [Laser Cutter Emergency
+        Guidelines](Laser-Cutter-Emergency-Guidelines)**
 
 # Out of focus
 
 There are times where you want to do work with the laser de-focused.
 You'll have to figure that out on a per material basis.
 
-<a href="Category:Laser" class="wikilink"
-title="Category:Laser">Category:Laser</a>
+Category:Laser

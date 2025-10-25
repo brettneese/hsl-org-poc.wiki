@@ -1,11 +1,9 @@
 This page was automatically copied from
-<a href="HYH_Meeting_Template" class="wikilink"
-title="HYH Meeting Template">HYH Meeting Template</a> by
-<a href="User:Phong" class="wikilink" title="User:Phong">User:Phong</a>.
+[HYH Meeting Template](HYH-Meeting-Template) by
+[User:Phong](User:Phong).
 If you would like to change the structure of how future meetings
 perform, please make any modifications to
-<a href="HYH_Meeting_Template" class="wikilink"
-title="HYH Meeting Template">HYH Meeting Template</a>. If you would like
+[HYH Meeting Template](HYH-Meeting-Template). If you would like
 to propose something at the next meeting, bring it up on the mailing
 list with "PROPOSAL:" in the subject line and Phong will add it to the
 next meeting's agenda.
@@ -13,7 +11,7 @@ next meeting's agenda.
 # Agenda
 
 - **Note Taker:**
-  <a href="User:rrix" class="wikilink" title="User:rrix">User:rrix</a>
+  [User:rrix](User:rrix)
 - **Moderator:** Austin Kipp
 - **Number of Members Present:** 12
 
@@ -25,8 +23,7 @@ next meeting's agenda.
 ## Financial Report
 
 - Funds in bank: \##FIXME## (Can be seen at
-  <a href="Financial_Report" class="wikilink"
-  title="Financial Report">Financial Report</a>.)
+  [Financial Report](Financial-Report).)
 
 ## Proposals
 
@@ -279,7 +276,5 @@ person says. Record the topics of discussion, and any items of consensus
 or controversy here. Detailed descriptions of the conversation should go
 on the discuss page for this meeting.
 
-<a href="Category:HYH" class="wikilink"
-title="Category:HYH">Category:HYH</a>
-<a href="Category:Meetings" class="wikilink"
-title="Category:Meetings">Category:Meetings</a>
+Category:HYH
+Category:Meetings

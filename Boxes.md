@@ -1,6 +1,6 @@
 One of the most common uses for the lasers is to create boxes. Now, you
 could design these all yourself in
-<a href="Inkscape" class="wikilink" title="Inkscape">Inkscape</a> or you
+[Inkscape](Inkscape) or you
 could be efficient and lazy. I recommend the latter. You can also make
 parameterized boxes in Fusion360, as a tool to help learn fusion. To do
 that you'll want to use one of the online box generators.
@@ -19,5 +19,4 @@ that you'll want to use one of the online box generators.
 - [Fusion 360 Tutorial – Parametric Laser Cut
   Boxes](https://www.youtube.com/watch?v=n0mxwChyHGc)
 
-<a href="Category:Laser" class="wikilink"
-title="Category:Laser">Category:Laser</a>
+Category:Laser

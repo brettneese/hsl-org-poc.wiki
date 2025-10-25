@@ -1,11 +1,9 @@
 This page was copied from
-<a href="HYH_Meeting_Template" class="wikilink"
-title="HYH Meeting Template">HYH Meeting Template</a> by
-<a href="User:Will" class="wikilink" title="User:Will">User:Will</a>. If
+[HYH Meeting Template](HYH-Meeting-Template) by
+[User:Will](User:Will). If
 you would like to change the structure of how future meetings perform,
 please make any modifications to
-<a href="HYH_Meeting_Template" class="wikilink"
-title="HYH Meeting Template">HYH Meeting Template</a>. If you would like
+[HYH Meeting Template](HYH-Meeting-Template). If you would like
 to propose something at the next meeting, bring it up on the mailing
 list with "PROPOSAL:" in the subject line and Phong will add it to the
 next meeting's agenda.
@@ -90,7 +88,5 @@ hackerspace?
   happened with the recent wood shop committee. Will commented that he
   wants action, regardless of whether the proposal passes or not.
 
-<a href="Category:HYH" class="wikilink"
-title="Category:HYH">Category:HYH</a>
-<a href="Category:Meetings" class="wikilink"
-title="Category:Meetings">Category:Meetings</a>
+Category:HYH
+Category:Meetings

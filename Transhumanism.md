@@ -1,2 +1,1 @@
-1.  REDIRECT <a href="Augmenting_Humanity" class="wikilink"
-    title="Augmenting Humanity">Augmenting Humanity</a>
+1.  REDIRECT [Augmenting Humanity](Augmenting-Humanity)

@@ -1,6 +1,6 @@
 ## HeatSync Labs
 
-![](Blood_sweat_tears.jpg "Blood_sweat_tears.jpg") We are HeatSync Labs,
+![](/files/Blood_sweat_tears.jpg "Blood_sweat_tears.jpg") We are HeatSync Labs,
 a non-profit community center for the modern age.   Our mission is to
 expand access to modern, functional, industrial tools to the community
 at large, including artists, engineers, and students. From YouTube™
@@ -174,7 +174,7 @@ and sharing. Now we want to bring that culture back home again. Amongst
 our group you'll find, for example, professional engineers,
 seamstresses, musicians, and students.
 
-![](andrea.jpg "andrea.jpg") **\*Andrea Young - Executive Director**
+![](/files/andrea.jpg "andrea.jpg") **\*Andrea Young - Executive Director**
 
 
 Andrea Young is a founding member of HeatSync Labs. She holds a Bachelor
@@ -187,7 +187,7 @@ working on an additional Bachelor of Arts in English with an emphasis on
 Education. She is also an avid gamer, comic enthusiast, and is eager to
 learn more about electrical engineering.
 
-![](Jeremy_Leung.jpg "Jeremy_Leung.jpg") **\*Jeremy Leung - Director of
+![](/files/Jeremy_Leung.jpg "Jeremy_Leung.jpg") **\*Jeremy Leung - Director of
 Education**
 
 
@@ -200,7 +200,7 @@ convey ideas and concepts through the available means. This has led him
 to a slight career change with his long-term employer, from Senior
 Systems Administrator to developing training programs.
 
-![](David_Huerta.jpg "David_Huerta.jpg") **\*David Huerta - Director of
+![](/files/David_Huerta.jpg "David_Huerta.jpg") **\*David Huerta - Director of
 Community Outreach**
 
 
@@ -214,7 +214,7 @@ Affinity Group and is a member of the IEEE Phoenix Section's Teacher
 In-Service Committee. David has presented at national conferences
 including Schmoocon, ABLEconf, and Toorcamp.
 
-![](Paul_Hickey.jpg "Paul_Hickey.jpg") **\*Paul Hickey - Director of
+![](/files/Paul_Hickey.jpg "Paul_Hickey.jpg") **\*Paul Hickey - Director of
 Finance**
 
 
@@ -226,7 +226,7 @@ District guidelines, and monitors grant money spending to ensure
 accountability within the grants office. Paul’s other passions include
 high-end electronics such as Home Automation and Audio-Visual equipment.
 
-![](Jacob_Rosenthal.jpg "Jacob_Rosenthal.jpg") **\*Jacob Rosenthal -
+![](/files/Jacob_Rosenthal.jpg "Jacob_Rosenthal.jpg") **\*Jacob Rosenthal -
 Director of Project Management**
 
 
@@ -287,8 +287,7 @@ collaboratively constructing the products of our imaginations.
 
 ## Submitted PDF
 
-<a href="Media:2K_Grant_Proposal.pdf" class="wikilink"
-title="2K_Grant_Proposal.pdf">2K_Grant_Proposal.pdf</a>
+[2K_Grant_Proposal.pdf](Media:2K-Grant-Proposal.pdf)
 
 ## Result
 

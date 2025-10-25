@@ -22,5 +22,4 @@ approximated from national numbers):
 - Nephritis, etc: 3
 - Suicide: 3
 
-<a href="Category:InterestingData" class="wikilink"
-title="Category:InterestingData">Category:InterestingData</a>
+Category:InterestingData

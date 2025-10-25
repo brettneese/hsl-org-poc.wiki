@@ -19,17 +19,16 @@ asking Darrell for help setting it up.
 
 # Tools
 
-- <a href="Mini_Mill" class="wikilink" title="Mini Mill">Mini Mill</a>
+- [Mini Mill](Mini-Mill)
   - [Mini Mill Central
     Machinery](https://drive.google.com/drive/folders/1CGHt1VYwuXsn87sUDjLvvVM7yX74rRln)
 - [The Blue
   Mill](https://drive.google.com/drive/folders/1rQvzQoBe5gYBewk1EDHVS26EffbWSkcz).
   Parts of a Sheldon and Rosnok (not 100% sure)
-- <a href="CNC_Mill" class="wikilink" title="CNC Mill">CNC Mill</a>
-  - <a href="CNC_Mill_Notes" class="wikilink" title="CNC Mill Notes">CNC
-    Mill Notes</a>
-  - <a href="CNC_Mill_Certification_Class" class="wikilink"
-    title="CNC Mill Certification Class">CNC Mill Certification Class</a>
+- [CNC Mill](CNC-Mill)
+  - [CNC
+    Mill Notes](CNC-Mill-Notes)
+  - [CNC Mill Certification Class](CNC-Mill-Certification-Class)
   - [CNC
     Mill](https://drive.google.com/drive/folders/1PlVlGvG7gO5_BHSXrYuvUXZfxU7Ucfy5).
     Someone's DIY conversion from a manual mill to a CNC
@@ -50,5 +49,4 @@ asking Darrell for help setting it up.
 - [Central Pneumatic Vertical Air
   Compressor](https://drive.google.com/drive/folders/13m1QV_Xsz7iT6HP0b1xq1DMbUbTyqV-_)
 
-<a href="Category:Machine_Shop" class="wikilink"
-title="Category:Machine Shop">Category:Machine Shop</a>
+Category:Machine Shop

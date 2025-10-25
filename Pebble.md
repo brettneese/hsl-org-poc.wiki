@@ -9,7 +9,7 @@ easily let you get started experimenting with Arduino programs.
   <https://github.com/lukeweston/Pebble/>
 - The Software is kept at <https://github.com/geekscape/Aiko>
 - The OneWire library is here:
-  ![<File:OneWire.zip>](OneWire.zip "File:OneWire.zip")
+  ![<File:OneWire.zip>](/files/OneWire.zip "OneWire.zip")
 
 The Pebble has a multitude of cool electronic components for you to play
 with. Our implementation of these boards include a 'standard' set of

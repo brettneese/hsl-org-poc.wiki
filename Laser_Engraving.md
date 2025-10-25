@@ -14,5 +14,4 @@ end.
 
 Document some stuff here.
 
-<a href="Category:Laser" class="wikilink"
-title="Category:Laser">Category:Laser</a>
+Category:Laser

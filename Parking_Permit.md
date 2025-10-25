@@ -1,5 +1,5 @@
 Download here:
-![<File:parkingpermit.pdf>](parkingpermit.pdf "File:parkingpermit.pdf")
+![<File:parkingpermit.pdf>](/files/parkingpermit.pdf "parkingpermit.pdf")
 
 Used for marking property within the lab so everyone knows whose it is
 and what will be done with it (otherwise it may be considered

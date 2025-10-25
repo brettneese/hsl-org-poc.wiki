@@ -1,11 +1,10 @@
-See <a href="CNC_Mill_Notes" class="wikilink" title="CNC Mill Notes">CNC
-Mill Notes</a> for notes made in preparation for teaching a class.
+See [CNC
+Mill Notes](CNC-Mill-Notes) for notes made in preparation for teaching a class.
 
 ## Certification
 
 Before you can use the CNC machine, you must take our **CNC Machine
-<a href="Certification_Class" class="wikilink"
-title="Certification Class">Certification Class</a>**, so you can learn
+[Certification Class](Certification-Class)**, so you can learn
 all the ins and outs of our specific machine.
 
 Being certified on the blue manual mill is a prerequisite to being
@@ -64,14 +63,14 @@ then executed by the machine, creating the part.
 
 There are several CAM programs available:
 
-- <a href="Fusion360" class="wikilink" title="Fusion360">Fusion360</a>
+- [Fusion360](Fusion360)
   is an integrated CAD-CAM which has a free version at the time of this
   edit. Autodesk has been reducing features in the free version over
   time trying to force people onto the paid version.
 
 <!-- -->
 
-- <a href="HSMXpress" class="wikilink" title="HSMXpress">HSMXpress</a>
+- [HSMXpress](HSMXpress)
   is a SolidWorks plugin for doing g-code generation from within
   Solidworks directly on a part. The express version only comes with the
   documentation that is in its help file, accessed in the plugin itself.
@@ -81,7 +80,7 @@ There are several CAM programs available:
 
 <!-- -->
 
-- <a href="CamBam" class="wikilink" title="CamBam">CamBam</a> is the CAM
+- [CamBam](CamBam) is the CAM
   program that can handle most everything, and the manual can be found
   at <http://www.cambam.info/doc/>
   - A printed CamBam manual is also kept at the CNC workstation.
@@ -112,18 +111,14 @@ dual-boot. These are the config files:
 
 LinuxCNC Config Files
 
-<a href="LinuxCNC_Inches_ini_file" class="wikilink"
-title="LinuxCNC Inches ini file">LinuxCNC Inches ini file</a>
+[LinuxCNC Inches ini file](LinuxCNC-Inches-ini-file)
 
-<a href="LinuxCNC_Pinout" class="wikilink"
-title="LinuxCNC Pinout">LinuxCNC Pinout</a>
+[LinuxCNC Pinout](LinuxCNC-Pinout)
 
 <figure>
 <embed src="RF-31.pdf" title="File:RF-31.pdf" />
-<figcaption><a href="File:RF-31.pdf">File:RF-31.pdf</a></figcaption>
+<figcaption>[File:RF-31.pdf](File:RF-31.pdf)</figcaption>
 </figure>
 
-<a href="Category:Machine_Shop" class="wikilink"
-title="Category:Machine Shop">Category:Machine Shop</a>
-<a href="Category:Mill" class="wikilink"
-title="Category:Mill">Category:Mill</a>
+Category:Machine Shop
+Category:Mill

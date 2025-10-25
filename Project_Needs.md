@@ -1,1 +1,1 @@
-1.  REDIRECT <a href="TODO" class="wikilink" title="TODO">TODO</a>
+1.  REDIRECT [TODO](TODO)

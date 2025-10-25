@@ -1,16 +1,14 @@
 **The Ultimaker is running, pending upkeep by
-<a href="User:Dfarms" class="wikilink"
-title="User:Dfarms">User:Dfarms</a>.**
+[User:Dfarms](User:Dfarms).**
 
 ## Basics
 
-Take a look at our <a href="Ultimaker_Quickstart_Guide" class="wikilink"
-title="Ultimaker Quickstart Guide">Ultimaker Quickstart Guide</a> for
+Take a look at our [Ultimaker Quickstart Guide](Ultimaker-Quickstart-Guide) for
 your five minute crash course on the Ultimaker 3D printer.
 
 ## Future Plans
 
-<a href="User:Dfarms" class="wikilink" title="I&#39;d">I'd</a> Really
+[I'd](User:Dfarms) Really
 like to update our machine to the Ultimaker 2 at some point.
 
 ## Tasks
@@ -38,12 +36,11 @@ like to update our machine to the Ultimaker 2 at some point.
 ### 18 October 2012
 
 - Set up remote gcode generation through dropbox (contact
-  <a href="User:Rrix" class="wikilink" title="User:Rrix">User:Rrix</a>)
+  [User:Rrix](User:Rrix))
 
 ### 12 October 2012
 
 - Flashed Marlin Rev2.0 on to machine
 - Set up RepetierHost for GCode generation
 
-<a href="Category:3D-Printing" class="wikilink"
-title="Category:3D-Printing">Category:3D-Printing</a>
+Category:3D-Printing

@@ -2,13 +2,12 @@
 
 ## Recurring Events
 
-- <a href="Open_Hours" class="wikilink" title="Open Hours">Open Hours</a>
+- [Open Hours](Open-Hours)
   — Mon, Tue, Wed 7pm - 10pm, Sat noon - 5pm.
 - Craft Night — 1st and 3rd Mondays each month 7pm - 10pm.
-- <a href="Young_Makers" class="wikilink" title="Young Makers">Young
-  Makers</a> — bimonthly 1st and 3rd Friday 6pm - 10pm.
-- <a href="Hack_Your_Hackerspace" class="wikilink"
-  title="Hack Your Hackerspace">Hack Your Hackerspace</a> — bi-monthly
+- [Young
+  Makers](Young-Makers) — bimonthly 1st and 3rd Friday 6pm - 10pm.
+- [Hack Your Hackerspace](Hack-Your-Hackerspace) — bi-monthly
   2nd Thursday 7pm, 4th Saturday 9am.
 - Craft Night — 1st and 3rd Monday 7pm - 10pm.
 
@@ -19,8 +18,8 @@
 **Monthly**
 
 - 3d Printer Day — 1st Sunday noon - 5pm.
-- <a href="Arduino_Night" class="wikilink" title="Arduino Night">Arduino
-  Night</a> — 1st Wednesday 7pm - 10pm.
+- [Arduino
+  Night](Arduino-Night) — 1st Wednesday 7pm - 10pm.
 - [Google Developer Group](https://www.meetup.com/phx-android/) — 3rd
   Thursday 7pm.
 - [AZ Haunters](https://azhaunters.com/) — Halloween themed making at
@@ -119,25 +118,21 @@ topics.
 
 ### Future Presentations
 
-- <a href="Presentations_DMS" class="wikilink"
-  title="Developing Maintainable Software">Developing Maintainable
-  Software</a>
+- [Developing Maintainable
+  Software](Presentations-DMS)
 
 ## Past Events
 
 [Group post of all events prior to
 2017](https://groups.google.com/g/heatsynclabs/c/zS3v8zAV5fQ/m/sbzW0sxWBgAJ)
 
-- <a href="HotTopics" class="wikilink" title="HotTopics">HotTopics</a>
-- <a href="Laser_Mustache_Party" class="wikilink"
-  title="One Year Anniversary Party">One Year Anniversary Party</a>
-- <a href="First_Friday" class="wikilink" title="First Friday">First
-  Friday</a>
-- <a href="Makerfaire" class="wikilink" title="Makerfaire">Makerfaire</a>
-- <a href="Physical_Data_Recovery" class="wikilink"
-  title="Physical_Data_Recovery">Physical_Data_Recovery</a>
-- Arduino and VOIP - <a href="Dial-a-Lulz" class="wikilink"
-  title="Dial-a-Lulz">Dial-a-Lulz</a>
+- [HotTopics](HotTopics)
+- [One Year Anniversary Party](Laser-Mustache-Party)
+- [First
+  Friday](First-Friday)
+- [Makerfaire](Makerfaire)
+- [Physical_Data_Recovery](Physical-Data-Recovery)
+- Arduino and VOIP - [Dial-a-Lulz](Dial-a-Lulz)
 - Astronomy
 - Eagle PCB Layout and Design
 - PCB Chemical Etching,Heat Transfer, with FeCl
@@ -176,8 +171,6 @@ topics.
 
 ## See Also
 
-- <a href="Fundraising" class="wikilink"
-  title="Fundraising">Fundraising</a>
+- [Fundraising](Fundraising)
 
-<a href="Category:Events" class="wikilink"
-title="Category:Events">Category:Events</a>
+Category:Events

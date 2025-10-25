@@ -191,11 +191,8 @@ width="500" alt="Conventional_Cutting.jpg" />
 
 # Manuals
 
-- <a href=":File:mini-mill-manual.pdf" class="wikilink"
-  title="Harbor Freight Model 4491 Mini-mill">Harbor Freight Model 4491
-  Mini-mill</a>
+- Harbor Freight Model 4491
+  Mini-mill
 
-<a href="Category:Machine_Shop" class="wikilink"
-title="Category:Machine Shop">Category:Machine Shop</a>
-<a href="Category:Mill" class="wikilink"
-title="Category:Mill">Category:Mill</a>
+Category:Machine Shop
+Category:Mill

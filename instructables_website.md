@@ -4,5 +4,4 @@ subjects.
 
 [instructables.com](http://www.instructables.com/)
 
-<a href="Category:Project_Tutorials" class="wikilink"
-title="Category:Project Tutorials">Category:Project Tutorials</a>
+Category:Project Tutorials

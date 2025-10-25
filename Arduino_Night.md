@@ -1,9 +1,9 @@
 Arduino Night is a time honored tradition that was originally started by
 another group at Gangplank and soon thereafter, adopted by
-<a href="HeatSync_Labs" class="wikilink" title="HeatSync Labs">HeatSync
-Labs</a>.
-<a href="HeatSync_Labs" class="wikilink" title="HeatSync Labs">HeatSync
-Labs</a> opens the door to welcome members of the community at large to
+[HeatSync
+Labs](HeatSync-Labs).
+[HeatSync
+Labs](HeatSync-Labs) opens the door to welcome members of the community at large to
 share knowledge and ideas on the Arduino microcontroller. Check the
 [Event Calendar](http://www.heatsynclabs.org/events/) for upcoming
 Arduino nights.
@@ -21,7 +21,7 @@ at the lab:
 
 <figure>
 <img src="arduino.jpg" title="File:arduino.jpg" />
-<figcaption><a href="File:arduino.jpg">File:arduino.jpg</a></figcaption>
+<figcaption>[File:arduino.jpg](File:arduino.jpg)</figcaption>
 </figure>
 
 </div>
@@ -41,7 +41,7 @@ at the lab:
 
 - Ethernet Shield v.1.1 - Older version of this. (The white ethernet
   shield)
-  ![<File:EtherShield.zip>](EtherShield.zip "File:EtherShield.zip")
+  ![<File:EtherShield.zip>](/files/EtherShield.zip "EtherShield.zip")
 - [Wave
   Shield](http://www.adafruit.com/index.php?main_page=product_info&cPath=17_21&products_id=94) -
   Play any uncompressed 22KHz, 16bit, mono Wave (.wav) files of any
@@ -150,5 +150,4 @@ Main Arduino Project Page:
 Great Arduino Tutorial by Lady Ada:
 <http://www.ladyada.net/learn/arduino/index.html>
 
-<a href="Category:Events" class="wikilink"
-title="Category:Events">Category:Events</a>
+Category:Events

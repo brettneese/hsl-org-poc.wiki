@@ -34,5 +34,4 @@ thing to have this and was not well attended.
 - Teach painting and host art meetups
 - Tech Tear Apart Setup
 
-<a href="Category:Project" class="wikilink"
-title="Category:Project">Category:Project</a>
+Category:Project

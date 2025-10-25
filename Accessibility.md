@@ -1,7 +1,6 @@
 Bryan and Jacob have been looking into accessibility grants. The
 following is our research which is being applied towards our current
-goal, the <a href="Verizon" class="wikilink"
-title="Verizon Foundation Grant">Verizon Foundation Grant</a>
+goal, the [Verizon Foundation Grant](Verizon)
 
 # Grants
 

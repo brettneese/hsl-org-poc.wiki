@@ -1,0 +1,7 @@
+# Migration temporary files
+*.py
+*.xml
+*.txt
+wiki_files/
+mediawiki-to-gfm/
+converted/

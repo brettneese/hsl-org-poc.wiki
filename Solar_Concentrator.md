@@ -90,7 +90,7 @@ Surface," Science V.151, pp523-529, published in 1966. )
 title="heliosync_cloudless_day.png" width="300"
 alt="heliosync_cloudless_day.png" /><img src="heliosync_cloudy_day.png" title="heliosync_cloudy_day.png"
 width="300" alt="heliosync_cloudy_day.png" />
-![](heliosync_all_data.png "heliosync_all_data.png")<img src="heliosync_power_density.png"
+![](/files/heliosync_all_data.png "heliosync_all_data.png")<img src="heliosync_power_density.png"
 title="heliosync_power_density.png" width="300"
 alt="heliosync_power_density.png" />
 

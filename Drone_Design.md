@@ -1,2 +1,2 @@
 1.  REDIRECT
-    <a href="UAS_Design" class="wikilink" title="UAS/Design">UAS/Design</a>
+    [UAS/Design](UAS-Design)

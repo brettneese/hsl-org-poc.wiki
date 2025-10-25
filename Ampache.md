@@ -1,15 +1,15 @@
 HeatSync Labs now has an Ampache server for background music. It is
-accessible from <a href="dn42" class="wikilink" title="dn42">dn42</a> at
+accessible from [dn42](dn42) at
 <http://pipsqueek.zrg.dn42> . The server is administrated by
-<a href="User:Rrix" class="wikilink" title="User:Rrix">User:Rrix</a> and
+[User:Rrix](User:Rrix) and
 any and all support questions should go to him, unless the internet at
 HSL is dying.
 
 ## Setting up the Client
 
 Whatever box that is hooked up to the HeatSync
-<a href="sound_system" class="wikilink" title="sound system">sound
-system</a> has to be able to stream using m3u's. VLC will work on every
+[sound
+system](sound-system) has to be able to stream using m3u's. VLC will work on every
 major platform but if all else fails, Windows Media Player will play the
 streams.
 
@@ -25,7 +25,7 @@ cannot find the stream file, you need to download the stream playlist:
 
 1.  Log in to the Ampache server, log in details are near the sound
     system. If not ask
-    <a href="User:Rrix" class="wikilink" title="User:Rrix">User:Rrix</a>
+    [User:Rrix](User:Rrix)
 2.  On the left side, under Playlist, click Democratic.
 3.  Click Play Democratic Playlist in the main view
     1.  An m3u will be downloaded

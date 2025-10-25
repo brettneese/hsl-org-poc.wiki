@@ -189,5 +189,4 @@ As seen at SuperHappyDevHouse at Hacker Dojo! The official HSL Laser
 Cutter Kickstarter flier (PDF direct link):
 <http://dotbloom.com/hsl_laser_cutter_kickstarter.pdf>
 
-<a href="Category:Laser" class="wikilink"
-title="Category:Laser">Category:Laser</a>
+Category:Laser

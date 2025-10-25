@@ -393,5 +393,4 @@ warmers, weights, etc
 
 ## See Also
 
-<a href="Nearspace_Balloon_2" class="wikilink"
-title="Nearspace Balloon 2">Nearspace Balloon 2</a>
+[Nearspace Balloon 2](Nearspace-Balloon-2)

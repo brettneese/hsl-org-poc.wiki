@@ -4,11 +4,9 @@ This is a conceptual layout of a 10,000 square foot space for HSL within
 a 15,425 square foot warehouse owned by an investor group.
 
 This is intended as a practical property model to use in considering
-<a href="An_Idea_For_Tempe_Migration" class="wikilink"
-title="An Idea For Tempe Migration">An Idea For Tempe Migration</a>.
+[An Idea For Tempe Migration](An-Idea-For-Tempe-Migration).
 
-See Also: <a href="New_Space_Noodling_2020" class="wikilink"
-title="New Space Noodling 2020">New Space Noodling 2020</a>
+See Also: [New Space Noodling 2020](New-Space-Noodling-2020)
 
 # HSL Operational View
 

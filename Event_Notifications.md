@@ -54,7 +54,5 @@ There may a way to switch to Mailchimp or similar platform with more
 complete automation. Exploration has begun, but the know how to complete
 this isn't part of my repertoire yet.
 
-<a href="Category:Project" class="wikilink"
-title="Category:Project">Category:Project</a>
-<a href="Category:Events" class="wikilink"
-title="Category:Events">Category:Events</a>
+Category:Project
+Category:Events

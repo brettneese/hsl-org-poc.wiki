@@ -22,7 +22,5 @@ Control computer
 
 MACH3 Manual
 
-<a href="Category:Machine_Shop" class="wikilink"
-title="Category:Machine Shop">Category:Machine Shop</a>
-<a href="Category:Mill" class="wikilink"
-title="Category:Mill">Category:Mill</a>
+Category:Machine Shop
+Category:Mill

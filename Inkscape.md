@@ -260,10 +260,10 @@ this step, because now that everything is a path, doing things like
 editing text becomes annoying.
 
 You can be done here if you're planning on working on the
-<a href="Mini_60W_Laser" class="wikilink" title="Mini 60W Laser">Mini
-60W Laser</a>, but if you want to work on the
-<a href="Large_80W_Laser" class="wikilink" title="Large 80W Laser">Large
-80W Laser</a> you'll need to save it as a different format.
+[Mini
+60W Laser](Mini-60W-Laser), but if you want to work on the
+[Large
+80W Laser](Large-80W-Laser) you'll need to save it as a different format.
 
 #### Do NOT Object to Path Everything
 
@@ -271,9 +271,9 @@ Unless you have a very good reason. When you do that, you risk turning
 lines you had, into pairs of strokes. If you select everything and then
 do "Object to Path" on the whole object, this is what it will look like
 when you bring it into
-<a href="LaserCut" class="wikilink" title="LaserCut">LaserCut</a> on the
-<a href="Large_80W_Laser" class="wikilink" title="Large 80W Laser">Large
-80W Laser</a>.
+[LaserCut](LaserCut) on the
+[Large
+80W Laser](Large-80W-Laser).
 
 <figure>
 <img src="lasercut-all-s2p.jpg" title="lasercut-all-s2p.jpg"
@@ -360,10 +360,10 @@ will be on the individual laser pages. Regardless though, you're going
 to be "Sneakernet"ing your file via a USB drive, so make sure you have
 one handy.
 
-- <a href="Mini_60W_Laser" class="wikilink" title="Mini 60W Laser">Mini
-  60W Laser</a>
-- <a href="Large_80W_Laser" class="wikilink" title="Large 80W Laser">Large
-  80W Laser</a>
+- [Mini
+  60W Laser](Mini-60W-Laser)
+- [Large
+  80W Laser](Large-80W-Laser)
 
 # External links
 
@@ -372,5 +372,4 @@ one handy.
 - [TinkerMill
   tutorial](http://wiki.tinkermill.org/index.php/Preparing_Files_With_Inkscape)
 
-<a href="Category:Laser" class="wikilink"
-title="Category:Laser">Category:Laser</a>
+Category:Laser

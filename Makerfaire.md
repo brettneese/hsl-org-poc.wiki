@@ -99,8 +99,7 @@ pay \$300 to sell things at our table.
 
 Below is the Makerfaire manual with it's rules and regulations as well
 as information on what to do when we arrive for the event:
-<a href="Media:BAMF10_Maker_Manual_FINAL.pdf" class="wikilink"
-title="Makerfaire Manual 2010">Makerfaire Manual 2010</a>
+[Makerfaire Manual 2010](Media:BAMF10-Maker-Manual-FINAL.pdf)
 
 ## Schedule
 

@@ -22,5 +22,4 @@ any welding work.
 [Miller TIG Welder Dynasty 200
 SD](https://drive.google.com/drive/folders/1NhS-WeXfpJbWZzr_m208nD-ai2gmBbUP)
 
-<a href="Category:Welding" class="wikilink"
-title="Category:Welding">Category:Welding</a>
+Category:Welding

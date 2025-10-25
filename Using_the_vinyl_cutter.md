@@ -12,8 +12,8 @@ update/maintain.
 1.  Design an image or find a black and white image on google.
 2.  Drag image onto the desktop or save it
 3.  Open
-    <a href="Sure_Cuts_a_Lot" class="wikilink" title="Sure Cuts a Lot">Sure
-    Cuts a Lot</a> program and drag image over into the program or
+    [Sure
+    Cuts a Lot](Sure-Cuts-a-Lot) program and drag image over into the program or
     import/open file.
 4.  Select image. Go to File -\> Trace image, click on it. (If you
     designed the image you can skip this step)
@@ -62,5 +62,4 @@ update/maintain.
 3.  Cutting will show on computer
 4.  Some time it will show 'sent to machine'. Click on 'ok'
 
-<a href="Category:Vinyl" class="wikilink"
-title="Category:Vinyl">Category:Vinyl</a>
+Category:Vinyl

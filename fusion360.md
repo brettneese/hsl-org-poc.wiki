@@ -12,8 +12,6 @@ have a \$25/month subscriptin cost at launch.
 
 [fusion360.autodesk.com](http://fusion360.autodesk.com/about)
 
-<a href="Category:CAD_Utilities" class="wikilink"
-title="Category:CAD Utilities">Category:CAD Utilities</a>
-<a href="Category:3D_Printing_Utilities" class="wikilink"
-title="Category:3D Printing Utilities">Category:3D Printing
-Utilities</a>
+Category:CAD Utilities
+Category:3D Printing
+Utilities

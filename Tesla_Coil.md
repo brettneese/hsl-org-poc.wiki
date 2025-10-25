@@ -23,10 +23,10 @@ beyond!)
 ## Design Summary
 
 Traditional Basic Tesla Coil Configuration:
-![<File:basictc.jpg>](basictc.jpg "File:basictc.jpg")
+![<File:basictc.jpg>](/files/basictc.jpg "basictc.jpg")
 
 Our configuration:
-![<File:Our_coil.png>](Our_coil.png "File:Our_coil.png")
+![<File:Our_coil.png>](/files/Our_coil.png "Our_coil.png")
 
 ## Estimated Voltage Output
 

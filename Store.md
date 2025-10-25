@@ -1,4 +1,4 @@
-<a href="/store">Back to Store</a>
+[Back to Store](/store)
 
 Attend a workshop or class and want to get the tools to go with it? Get
 it straight from the lab!
@@ -19,11 +19,11 @@ objects or environments.
 Arduino can sense the environment by receiving input from a variety of
 sensors and can affect its surroundings by controlling lights, motors,
 and other actuators. The microcontroller on the board is programmed
-using the <a href="http://arduino.cc/en/Reference/HomePage">Arduino
-programming language</a> (based
-on <a href="http://wiring.org.co/" rel="nofollow">Wiring</a>) and the
+using the [Arduino
+programming language](http://arduino.cc/en/Reference/HomePage) (based
+on [Wiring](http://wiring.org.co/)) and the
 Arduino development environment (based
-on <a href="http://www.processing.org/" rel="nofollow">Processing</a>).
+on [Processing](http://www.processing.org/)).
 Arduino projects can be stand-alone or they can communicate with
 software on running on a computer (e.g. Flash, Processing, MaxMSP).
 
@@ -42,8 +42,8 @@ as a temperature sensor, LDR, potentiometer, pushbuttons and a space for
 an LCD display (LCD sold separately), all nicely integrated onto a PCB,
 to easily let you get started experimenting with Arduino programs. See
 the
-<a href="http://www.heatsynclabs.org/wiki/Pebble" target="_blank">HeatSync
-Labs Wiki article on the Pebble</a> for more info. <strong>Does not
+[HeatSync
+Labs Wiki article on the Pebble](http://www.heatsynclabs.org/wiki/Pebble) for more info. <strong>Does not
 include LCD screen, sold separately below.</strong>
 
 \[wp_cart:Pebble Kit:price:35.00:end\]
@@ -56,8 +56,8 @@ Pebble (Board Only): \$5
 
 <a href="http://www.heatsynclabs.org/store/img_20110129_025802_small/" rel="attachment wp-att-1258"><img class="alignright size-full wp-image-1258" title="IMG_20110129_025802_small" src="http://www.heatsynclabs.org/wp-content/uploads/2011/01/IMG_20110129_025802_small.jpg" alt="" width="180" height="126" /></a>Just
 the circuit board for the Pebble, no components. See
-the <a href="http://www.heatsynclabs.org/wiki/Pebble" target="_blank">HeatSync
-Labs Wiki article on the Pebble</a> for more info including a Bill of
+the [HeatSync
+Labs Wiki article on the Pebble](http://www.heatsynclabs.org/wiki/Pebble) for more info including a Bill of
 Materials.<strong> </strong>
 
 \[wp_cart:Pebble (Board Only):price:5.00:end\]

@@ -11,8 +11,7 @@ user manual. Many tools will require additional and more specific safety
 precautions not outlined on other signage in the lab.
 
 When creating new signs in the lab it may be helpful to consider the
-<a href="Press_Kit#Logo_Pack_.26_Brand_Standards" class="wikilink"
-title="brand standards">brand standards</a>.
+[brand standards](Press-Kit#Logo-Pack-.26-Brand-Standards).
 
 Many of the donation bins were made by David Flores and the front panels
 can be removed and updated.
@@ -25,12 +24,10 @@ can be removed and updated.
   made with black vinyl.
 - On some tools Training Required stickers read: "Notification HeatSync
   Labs Training Required".
-- ![<File:No_Trespassing_Sign.zip>](No_Trespassing_Sign.zip "File:No_Trespassing_Sign.zip")
+- ![<File:No_Trespassing_Sign.zip>](/files/No_Trespassing_Sign.zip "No_Trespassing_Sign.zip")
   We may need a this in Spanish also.
-- <a href="Parking_Permit" class="wikilink"
-  title="Parking Permits">Parking Permits</a> and
-  <a href="Parking_Ticket" class="wikilink"
-  title="Parking Tickets">Parking Tickets</a> are used for tagging
+- [Parking Permits](Parking-Permit) and
+  [Parking Tickets](Parking-Ticket) are used for tagging
   non-lab owned stuff in the lab.
 
 <File:General_No_Trespassing.jpg> <File:General_Do_Not_Enter_Stairs.jpg>
@@ -46,26 +43,25 @@ donation bin between electronics and the woodworking tools area.
 <File:General_Collect_Your_Stuff_Shelf.png>
 <File:General_Parking_Permits.png>
 
-## <a href="3D_Printers" class="wikilink" title="3d Printer Station">3d
-Printer Station</a>
+## [3d
+Printer Station](3D-Printers)
 
 <File:3d_Printing_QR_Code.jpg> <File:3d_Printing_Guidelines.jpg>
 <File:3d_Printing_Donation_Box.jpg> <File:3d_Printing_BYOF.jpg>
 <File:3d_Printing_Completed_Parts_Bin.jpg>
 <File:3d_Printing_Wash_Station.jpg>
 
-## <a href="Arts_and_Crafts" class="wikilink" title="Arts and Crafts">Arts
-and Crafts</a>
+## [Arts
+and Crafts](Arts-and-Crafts)
 
 <File:Art_Station_Donation_Bin.jpg>
 
-## <a href="Bicycle_Repair_Station" class="wikilink"
-title="Bike Sync Labs">Bike Sync Labs</a>
+## [Bike Sync Labs](Bicycle-Repair-Station)
 
 <File:Bicycle_Station_Sign.jpg> <File:Bicycle_Vinyl_Decal.jpg>
 
-## <a href="Laser_Cutters" class="wikilink" title="Laser Station">Laser
-Station</a>
+## [Laser
+Station](Laser-Cutters)
 
 - <figure>
   <embed src="Laser_Scrap_Sign_F.zip" title="Laser Scrap Signage" />
@@ -83,8 +79,8 @@ Station</a>
 <File:Laser_Do_Not_Operate_Unattended.jpg>
 <File:Laser_Scap_Sign.png%7Claser> scrap sign
 
-## <a href="Machine_Shop" class="wikilink" title="Machine Shop">Machine
-Shop</a>
+## [Machine
+Shop](Machine-Shop)
 
 <File:Machining_Yellow_Door_Sign.jpg>
 <File:Machining_White_Door_Sign.jpg> <File:Machining_Breaker_Sign.jpg>
@@ -92,9 +88,8 @@ Shop</a>
 <File:Machining_Welding_Wall_Sign.jpg>
 <File:Machining_Starret_Tap_Drill_Sizes.jpg>
 
-## <a href="Electronics" class="wikilink"
-title="Electronics and Microcontrollers">Electronics and
-Microcontrollers</a>
+## [Electronics and
+Microcontrollers](Electronics)
 
 <File:Microcontroller_Donation_Box.jpg>
 <File:Electronics_Microcontroller_Sign.png>
@@ -103,13 +98,13 @@ Microcontrollers</a>
 <File:Electronics_Soldering_Sign_2.png>
 <File:Electronics_Soldering_Instructions.png>
 
-## <a href="Sewing" class="wikilink" title="Sewing">Sewing</a>
+## [Sewing](Sewing)
 
 <File:Sewing_Machine_Certification.jpg>
 <File:Sewing_Hackerspace_Rulez.jpg> <File:Sewing_Light_Switch.jpg>
 <File:Sewing_Certified_Users.jpg>
 
-## <a href="Welding" class="wikilink" title="Welding">Welding</a>
+## [Welding](Welding)
 
 <File:Welding_Back_Door_Warnings.jpg>
 <File:Welding_Turn_Off_Gas_By_Tanks.jpg>
@@ -118,7 +113,7 @@ Microcontrollers</a>
 ## Window
 
 <File:Window_Poster_Left.jpg> <File:Window_Poster_Right.jpg> \|
-![<File:hsl_flier_1.pdf>](hsl_flier_1.pdf "File:hsl_flier_1.pdf")
+![<File:hsl_flier_1.pdf>](/files/hsl_flier_1.pdf "hsl_flier_1.pdf")
 <File:Window_Entrance_Sign_At_108.jpg> <File:Window_Jewelry_Display.jpg>
 <File:Window_We_Don't_Sell_Things.jpg>
 <File:Window_Wooden_Gear_Sign.jpg>

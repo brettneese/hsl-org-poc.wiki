@@ -43,20 +43,20 @@ paying members occupying our location nearly 24/7.
 
 Download the logo pack, including the branding guidelines for proper use
 here ![<File:Heatsync> labs logo
-pack.zip](Heatsync_labs_logo_pack.zip "File:Heatsync labs logo pack.zip")
+pack.zip](/files/Heatsync_labs_logo_pack.zip "Heatsync labs logo pack.zip")
 
 For **just** our brand standards, see:
-![<File:Heatsync_labs_brand_standards.pdf>](Heatsync_labs_brand_standards.pdf "File:Heatsync_labs_brand_standards.pdf")
+![<File:Heatsync_labs_brand_standards.pdf>](/files/Heatsync_labs_brand_standards.pdf "Heatsync_labs_brand_standards.pdf")
 
 ## Flier / Poster
 
 Promote HeatSync with this snazzy flier:
-![<File:hsl_flier_1.pdf>](hsl_flier_1.pdf "File:hsl_flier_1.pdf")
+![<File:hsl_flier_1.pdf>](/files/hsl_flier_1.pdf "hsl_flier_1.pdf")
 
 ## CNC Ready Vector
 
 Vector File Ready for the laser or vinyl cutter:
-![<File:HeattSync_Logo_Simplified_SVG.zip>](HeattSync_Logo_Simplified_SVG.zip "File:HeattSync_Logo_Simplified_SVG.zip")
+![<File:HeattSync_Logo_Simplified_SVG.zip>](/files/HeattSync_Logo_Simplified_SVG.zip "HeattSync_Logo_Simplified_SVG.zip")
 
 - (See logo pack above for full color vector versions)
 
@@ -74,7 +74,7 @@ height="360" />
 <figure>
 <img src="Heatsync_labs_icon_-_black_-_latest.png"
 title="File:Heatsync labs icon - black - latest.png" />
-<figcaption><a href="File:Heatsync">File:Heatsync</a> labs icon - black
+<figcaption>[File:Heatsync](File:Heatsync) labs icon - black
 - latest.png</figcaption>
 </figure>
 
@@ -88,7 +88,7 @@ height="230" />
 <figure>
 <img src="Heatsync_labs_logo_-_black_-_latest.png"
 title="File:Heatsync labs logo - black - latest.png" />
-<figcaption><a href="File:Heatsync">File:Heatsync</a> labs logo - black
+<figcaption>[File:Heatsync](File:Heatsync) labs logo - black
 - latest.png</figcaption>
 </figure>
 

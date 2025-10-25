@@ -4,13 +4,11 @@ there is opportunity for overlap with a fundraising idea.
 
 ## Previous Fundraisers
 
-- <a href="BBQ" class="wikilink" title="BBQ">BBQ</a> / Jam Session --
+- [BBQ](BBQ) / Jam Session --
   or, the blog picture that lost us insurance
 - Lan Party - 5/1/2010 noon-midnight
-- <a href="Poker_Night_Fundraiser" class="wikilink"
-  title="Poker Night">Poker Night</a> - 10/03/09 @ 6-10pm
-- <a href="Laser_Mustache_Party" class="wikilink"
-  title="Laser Mustache Party">Laser Mustache Party</a>
+- [Poker Night](Poker-Night-Fundraiser) - 10/03/09 @ 6-10pm
+- [Laser Mustache Party](Laser-Mustache-Party)
 - Water Balloon FIght
 
 ## Fundraising Ideas
@@ -26,8 +24,7 @@ there is opportunity for overlap with a fundraising idea.
 
 ## Donation Letter
 
-<a href="Media:Donation_Request_Letter.doc" class="wikilink"
-title="Donation Letter">Donation Letter</a>
+[Donation Letter](Media:Donation-Request-Letter.doc)
 
 ## Swag Ideas
 

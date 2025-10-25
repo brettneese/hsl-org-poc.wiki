@@ -8,8 +8,7 @@
   and switching black and white level arrows on top to the other side
 - Now you'll want to create a white background and cut and paste out
   just your stencil (this way you don't print a ton of wasted black)
-- now follow <a href="PCB_Etching" class="wikilink"
-  title="PCB_Etching">PCB_Etching</a>
+- now follow [PCB_Etching](PCB-Etching)
   - You'll want to seal with green
   - etch as little stencil as you have to as every bit of copper you
     etch is wasted etchant(cut away unneccessary)

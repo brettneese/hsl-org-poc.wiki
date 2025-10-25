@@ -16,8 +16,7 @@ basic soldering for kids, Arduino microcontroller programming, wearable
 computing, mill and lathe usage, and knitting. One of our goals as a an
 educational nonprofit is to bring back the knowledge of how to build
 things to solve problems, and our workshops directly address this goal.
-Stay tuned to **<a href="www.heatsynclabs.org" class="wikilink"
-title="www.heatsynclabs.org">www.heatsynclabs.org</a>** to catch the
+Stay tuned to **[www.heatsynclabs.org](www.heatsynclabs.org)** to catch the
 latest news on HeatSync Labs workshops and events!
 
 

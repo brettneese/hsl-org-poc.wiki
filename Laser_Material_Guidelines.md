@@ -61,8 +61,8 @@ few really important reasons:
 - E Pw == Engrave Power
 - E Scan Gap == Engrave Scan Gap
 
-# <a href="Large_80W_Laser" class="wikilink" title="Large 80W Laser">Large
-80W Laser</a>
+# [Large
+80W Laser](Large-80W-Laser)
 
 ## Acrylic
 
@@ -194,9 +194,8 @@ any depth. You can probably even go faster than 300.
 ### Known good
 
 - Readi-board -
-  <a href=":File:MSDS-InSitePS.pdf" class="wikilink" title="MSDS">MSDS</a>
-- Elmer's - <a href=":File:DBH_SDS_13228XXXX.pdf" class="wikilink"
-  title="MSDS">MSDS</a>
+  MSDS
+- Elmer's - MSDS
 
 ### Settings
 
@@ -234,8 +233,8 @@ any depth. You can probably even go faster than 300.
 `6   45  70          `
 `20  20  70  `
 
-# <a href="Mini_60W_Laser" class="wikilink" title="Mini 60W Laser">Mini
-60W Laser</a>
+# [Mini
+60W Laser](Mini-60W-Laser)
 
 ## Acrylic
 
@@ -263,10 +262,7 @@ these. Anything under 20 Power is effectively 0.
 
 # Files
 
-- <a href=":File:large-laser-log.xlsx" class="wikilink"
-  title="Large laser log data">Large laser log data</a>
-- <a href=":File:small-laser-log.xlsx" class="wikilink"
-  title="Small laser log data">Small laser log data</a>
+- Large laser log data
+- Small laser log data
 
-<a href="Category:Laser" class="wikilink"
-title="Category:Laser">Category:Laser</a>
+Category:Laser

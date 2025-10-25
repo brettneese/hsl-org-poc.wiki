@@ -9,8 +9,8 @@ clone) is working!</span>**
 # I WANT TO USE THE UM2
 
 **Are you familiar with the Cura workflow? Skip down to
-<a href="#Common_Issues" class="wikilink" title="#Common Issues">#Common
-Issues</a>**
+[#Common
+Issues](#Common-Issues)**
 
 The Ultimaker 2 is our wonderful fancy Dutch 3D printer. Due to
 increasing globalization and lost traditional values, the UM2, much like
@@ -103,7 +103,7 @@ cura settings to work.
 This is an example of the type of 3d print that will need custom
 settings.
 
-![](isis-one-desktop-3d-printer-5.jpg "isis-one-desktop-3d-printer-5.jpg")
+![](/files/isis-one-desktop-3d-printer-5.jpg "isis-one-desktop-3d-printer-5.jpg")
 If those defaults don't make sense to you for some reason (You're
 printing a structural piece for example and need a stronger infill) you
 can adjust the settings, but realize that will probably affect print
@@ -215,5 +215,4 @@ air. Make sure the machine is turned off, and you're done.
 - DO NOT REMOVE THE HOTEND SCREWS
 - DO NOT ATTEMPT TO INSERT SMALL OBJECTS INTO THE NOZZLE (EVER)
 
-<a href="Category:3D-Printing" class="wikilink"
-title="Category:3D-Printing">Category:3D-Printing</a>
+Category:3D-Printing

@@ -10,8 +10,7 @@ would require a proposal.
 
 HeatSync Labs is now required to record all donations valued at over
 \$50 for tax purposes. After someone accepts a donation be sure to fill
-out a <a href="Donation_Receipt" class="wikilink"
-title="Donation_Receipt">Donation_Receipt</a> if applicable.
+out a [Donation_Receipt](Donation-Receipt) if applicable.
 
 ## Financial Donations
 
@@ -46,5 +45,4 @@ to this address.
 The following is a Board drafted donation letter that can be used for
 soliciting donations for HeatSync Lab events or activities.
 
-- <a href="Media:Donation_Request_Letter.doc" class="wikilink"
-  title="Donation Letter">Donation Letter</a>
+- [Donation Letter](Media:Donation-Request-Letter.doc)

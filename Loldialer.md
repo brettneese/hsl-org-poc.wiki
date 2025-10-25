@@ -1,6 +1,5 @@
 If you're at HeatSync Labs and the loldialer isnt working, try
-<a href="Loldialer_HeatSyncLabs_Config" class="wikilink"
-title="Loldialer_HeatSyncLabs_Config">Loldialer_HeatSyncLabs_Config</a>
+[Loldialer_HeatSyncLabs_Config](Loldialer-HeatSyncLabs-Config)
 
 This is a horrible idea, but it must be done, or else the terrorists
 win.
@@ -86,5 +85,4 @@ it will probably look like this:
 Randomly generate a phone number that isn't part of an emergency service
 or public utility on Friday at midnight and Fridayroll it.
 
---<a href="User:Huertanix" class="wikilink"
-title="Huertanix">Huertanix</a> 19:59, 7 November 2010 (UTC)
+--[Huertanix](User:Huertanix) 19:59, 7 November 2010 (UTC)

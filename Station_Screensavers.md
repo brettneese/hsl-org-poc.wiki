@@ -26,5 +26,4 @@ screensaver manually. Still not sure why it won't wake up monitors.
 We could also add digital photo frames to the stations that don't have
 computers (Sewing, Electronics, Woodworking etc).
 
-<a href="Category:Project" class="wikilink"
-title="Category:Project">Category:Project</a>
+Category:Project

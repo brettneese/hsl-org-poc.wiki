@@ -52,7 +52,7 @@ proposal.
 - [Verizon](http://www.verizonfoundation.org/grant/index.shtml) 501c3
   required, Education and Literacy, Safety and Health, avg \$10k -We've
   started an application
-  <a href="Verizon" class="wikilink" title="Here">Here</a>
+  [Here](Verizon)
 - [Bank of the
   West](https://www.bankofthewest.com/about-us/community-support/charitable-investments.html)
   501c3 Required, Community and Economic Development, Education and Job
@@ -124,10 +124,8 @@ project and HeatSync signs on for 15% for operational expenses, with the
 rest administered to you based on your proposal.
 
 - <http://grants.gov/> government grants for research and development
-- <a href="Blueprint_for_Neuroscience_Research_Science_Education_Award"
-  class="wikilink"
-  title="Blueprint for Neuroscience Research Science Education Award">Blueprint
-  for Neuroscience Research Science Education Award</a>
+- [Blueprint
+  for Neuroscience Research Science Education Award](Blueprint-for-Neuroscience-Research-Science-Education-Award)
 - [Technology and Media Services for Individuals With
   Disabilities--Steppingstones of Technology Innovation for Children
   With Disabilities (Phase 1) CFDA Number

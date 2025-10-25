@@ -9,5 +9,4 @@ Labs while also showing off some fun making.
 Come to the Vinyl Cutter Night on Tuesday 03/19/2024 6pm - 9pm if you
 want to help make Halloween Themed Eggs.
 
-<a href="Category:Events" class="wikilink"
-title="Category:Events">Category:Events</a>
+Category:Events

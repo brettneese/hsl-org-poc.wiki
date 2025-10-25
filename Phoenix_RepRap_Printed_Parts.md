@@ -364,8 +364,7 @@ The volume extruded is <strong>0.342 cc</strong>.<br />
 <td><p><a
 href="https://reprap.svn.sourceforge.net/svnroot/reprap/trunk/mendel/mechanics/solid-models/cartesian-robot-m4/printed-parts/x-carriage-belt-clamp_2off.stl">x-carriage-belt-clamp</a></p></td>
 <td><p>2</p></td>
-<td><p><a href="Image:" class="wikilink"
-title="thumb">thumb</a></p></td>
+<td><p>[thumb](Image:)</p></td>
 <td><p>The text has 4080 lines and a size of 124.0 KB.<br />
 The total build time is <strong>158 s =~ 3min</strong>.<br />
 The total distance extruded is 1739.5 mm.<br />
