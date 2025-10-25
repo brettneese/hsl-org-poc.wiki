@@ -23,24 +23,24 @@ style="border: 1px solid #80e080; border-right-width: 3px; border-bottom-width: 
 <p>Community Information</p>
 </div>
 <ul>
-<li>[New to HeatSync Labs?](New-to-HeatSync-Labs?)</li>
-<li>[FAQ](Faq)</li>
-<li>[Events](Events)
+<li><a href="New-to-HeatSync-Labs?">New to HeatSync Labs?</a></li>
+<li><a href="Faq">FAQ</a></li>
+<li><a href="Events">Events</a>
 <ul>
-<li>[Hack Your Hackerspace](Hack-Your-Hackerspace)</li>
+<li><a href="Hack-Your-Hackerspace">Hack Your Hackerspace</a></li>
 </ul></li>
-<li>[Rules
-and Guidelines](Rules)
+<li><a href="Rules">Rules
+and Guidelines</a>
 <ul>
-<li>[Operational Policies](Operational-Policies)</li>
+<li><a href="Operational-Policies">Operational Policies</a></li>
 </ul></li>
-<li>[Google
-Discussion group](https://groups.google.com/g/heatsynclabs/) for official proposals and formal
+<li><a href="https://groups.google.com/g/heatsynclabs/">Google
+Discussion group</a> for official proposals and formal
 announcements.</li>
-<li>[Slack invite link](http://bit.ly/hslslack) to post on
+<li><a href="http://bit.ly/hslslack">Slack invite link</a> to post on
 specific channels for stations where appropriate.</li>
-<li>[Open
-Hours](Open-Hours)</li>
+<li><a href="Open-Hours">Open
+Hours</a></li>
 </ul>
 <div style="margin:0;background-color:#e0ffe0;font-size:120%;font-weight:bold;border:1px solid #80e080;text-align:left;color:#000;padding:0.2em 0.4em;">
 <p>Lab Resources</p>
@@ -49,36 +49,36 @@ Hours](Open-Hours)</li>
 Slack in the relevant channel (or general) expressing interest and
 asking for help.</p>
 <ul>
-<li>[3D-Printing](3D-Printers)</li>
-<li>[Arts and Crafts](Arts-and-Crafts)</li>
-<li>[A/V
-Station](AudioVisual)</li>
-<li>[Bicycle Repair Station](Bicycle-Repair-Station)</li>
-<li>[Biochem
-Lab](Biochem-Lab)</li>
-<li>[Electronics](Electronics)</li>
-<li>[Jewelry](Jewelry)</li>
-<li>[Laser
-Cutters](Laser-Cutters) ([FAQ](Laser-FAQ))</li>
-<li>[Leather Working](Leather-Working)</li>
-<li>[Library](Library)</li>
-<li>[Machine
-Shop](Machine-Shop)</li>
-<li>[Screen Printing](Screen-Printing)</li>
-<li>[Sewing](Sewing)</li>
-<li>[Vinyl
-Cutter](Vinyl-Cutter)</li>
-<li>[Welding](Welding)</li>
-<li>[Wood
-Shop](WoodShop)</li>
-<li>[Other Resources](Other-Resources)</li>
+<li><a href="3D-Printers">3D-Printing</a></li>
+<li><a href="Arts-and-Crafts">Arts and Crafts</a></li>
+<li><a href="AudioVisual">A/V
+Station</a></li>
+<li><a href="Bicycle-Repair-Station">Bicycle Repair Station</a></li>
+<li><a href="Biochem-Lab">Biochem
+Lab</a></li>
+<li><a href="Electronics">Electronics</a></li>
+<li><a href="Jewelry">Jewelry</a></li>
+<li><a href="Laser-Cutters">Laser
+Cutters</a> (<a href="Laser-FAQ">FAQ</a>)</li>
+<li><a href="Leather-Working">Leather Working</a></li>
+<li><a href="Library">Library</a></li>
+<li><a href="Machine-Shop">Machine
+Shop</a></li>
+<li><a href="Screen-Printing">Screen Printing</a></li>
+<li><a href="Sewing">Sewing</a></li>
+<li><a href="Vinyl-Cutter">Vinyl
+Cutter</a></li>
+<li><a href="Welding">Welding</a></li>
+<li><a href="WoodShop">Wood
+Shop</a></li>
+<li><a href="Other-Resources">Other Resources</a></li>
 </ul>
 <div style="margin:0;background-color:#e0ffe0;font-size:120%;font-weight:bold;border:1px solid #80e080;text-align:left;color:#000;padding:0.2em 0.4em;">
 <p>Outside Resources</p>
 </div>
 <ul>
-<li>[Local Resources](Local-Resources)</li>
-<li>[Podcasts](Podcasts)</li>
+<li><a href="Local-Resources">Local Resources</a></li>
+<li><a href="Podcasts">Podcasts</a></li>
 <li>Tutorials</li>
 </ul></td>
 <td width="50%" data-valign="top"
@@ -86,41 +86,41 @@ style="border: 1px solid #a0a0ff; border-right-width: 3px; border-bottom-width: 
 <p>Administration</p>
 </div>
 <ul>
-<li>[How to Run HeatSync Labs](How-to-Run-HeatSync-Labs)</li>
-<li>[Operations team](Operations-team)</li>
+<li><a href="How-to-Run-HeatSync-Labs">How to Run HeatSync Labs</a></li>
+<li><a href="Operations-team">Operations team</a></li>
 </ul>
 <ul>
 <li>Money
 <ul>
-<li>[Finances](Finances)</li>
-<li>[Donations](Donations)</li>
-<li>[Fundraising](Fundraising)</li>
-<li>[Grants](Grants)</li>
-<li>[Hackerspace Discounts](Hackerspace-Discounts)</li>
+<li><a href="Finances">Finances</a></li>
+<li><a href="Donations">Donations</a></li>
+<li><a href="Fundraising">Fundraising</a></li>
+<li><a href="Grants">Grants</a></li>
+<li><a href="Hackerspace-Discounts">Hackerspace Discounts</a></li>
 </ul></li>
 </ul>
 <ul>
-<li>[Bylaws](Bylaws) (aka
+<li><a href="Bylaws">Bylaws</a> (aka
 constitution, charter)</li>
-<li>[Meeting Minutes](Public-Meeting-Minutes)</li>
-<li>[Forms](Forms)</li>
-<li>[Procedures](Procedures)</li>
-<li>[Document Retention and
-Destruction Policy](Document-Retention-and-Destruction-Policy)</li>
+<li><a href="Public-Meeting-Minutes">Meeting Minutes</a></li>
+<li><a href="Forms">Forms</a></li>
+<li><a href="Procedures">Procedures</a></li>
+<li><a href="Document-Retention-and-Destruction-Policy">Document Retention and
+Destruction Policy</a></li>
 <li>Board
 <ul>
-<li>[Board
-Members](Board-Members)</li>
-<li>[Board Elections](Board-Elections)</li>
+<li><a href="Board-Members">Board
+Members</a></li>
+<li><a href="Board-Elections">Board Elections</a></li>
 </ul></li>
 </ul>
 <div style="margin:0;background-color:#e0e0ff;font-size:120%;font-weight:bold;border:1px solid #a0a0ff;text-align:left;color:#000;padding:0.2em 0.4em;">
 <p>Public Info</p>
 </div>
 <ul>
-<li>[Press Kit aka Logos &amp;
-Flyers](Press-Kit)</li>
-<li>[Press](Press)</li>
+<li><a href="Press-Kit">Press Kit aka Logos &amp;
+Flyers</a></li>
+<li><a href="Press">Press</a></li>
 </ul></td>
 </tr>
 </tbody>
