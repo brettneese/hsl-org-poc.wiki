@@ -102,7 +102,7 @@ style="border: 1px solid #a0a0ff; border-right-width: 3px; border-bottom-width: 
 <ul>
 <li>[Bylaws](Bylaws) (aka
 constitution, charter)</li>
-<li>[Meeting Minutes](Meeting-Minutes)</li>
+<li>[Meeting Minutes](Public-Meeting-Minutes)</li>
 <li>[Forms](Forms)</li>
 <li>[Procedures](Procedures)</li>
 <li>[Document Retention and

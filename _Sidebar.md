@@ -36,7 +36,7 @@
 - [Finances](Finances)
 - [Donations](Donations)
 - [Bylaws](Bylaws)
-- [Meeting Minutes](Meeting-Minutes)
+- [Meeting Minutes](Public-Meeting-Minutes)
 - [Board Members](Board-Members)
 - [Forms](Forms)
 
