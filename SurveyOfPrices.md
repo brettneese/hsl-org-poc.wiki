@@ -1,1 +1,0 @@
-1.  REDIRECT [Survey of Subscription Fees](Survey-of-Subscription-Fees)

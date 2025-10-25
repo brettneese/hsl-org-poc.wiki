@@ -1,1 +1,0 @@
-1.  REDIRECT [Lets Encrypt SSL On Apache](Lets-Encrypt-SSL-On-Apache)

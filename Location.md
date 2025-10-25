@@ -1,1 +1,0 @@
-1.  REDIRECT [2010 Location Search](2010-Location-Search)

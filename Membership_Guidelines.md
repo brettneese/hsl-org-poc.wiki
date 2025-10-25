@@ -1,1 +1,0 @@
-1.  REDIRECT [Rules#Membership Guidelines](Rules#Membership-Guidelines)

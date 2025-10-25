@@ -1,1 +1,0 @@
-1.  REDIRECT [Hack Your Hackerspace](Hack-Your-Hackerspace)

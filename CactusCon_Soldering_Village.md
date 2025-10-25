@@ -1,1 +1,0 @@
-1.  REDIRECT [CactusCon Hardware Village](CactusCon-Hardware-Village)

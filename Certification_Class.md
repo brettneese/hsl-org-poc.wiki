@@ -1,1 +1,0 @@
-1.  REDIRECT [CNC Mill Certification Class](CNC-Mill-Certification-Class)
