@@ -7,8 +7,8 @@ there is opportunity for overlap with a fundraising idea.
 - [BBQ](BBQ) / Jam Session --
   or, the blog picture that lost us insurance
 - Lan Party - 5/1/2010 noon-midnight
-- [Poker Night](Poker-Night-Fundraiser) - 10/03/09 @ 6-10pm
-- [Laser Mustache Party](Laser-Mustache-Party)
+- [Poker Night](Poker Night Fundraiser) - 10/03/09 @ 6-10pm
+- [Laser Mustache Party](Laser Mustache Party)
 - Water Balloon FIght
 
 ## Fundraising Ideas

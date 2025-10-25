@@ -55,18 +55,18 @@ This are some interesting, potentially practical uses:
 ## Design
 
 See
-[UAS/Design](UAS-Design)
+[UAS/Design](UAS Design)
 
 ## Implementation
 
-- Hardware [UAS/Initial_BOM](UAS-Initial-BOM)
-- Software [UAS/Software](UAS-Software)
+- Hardware [UAS/Initial_BOM](UAS Initial BOM)
+- Software [UAS/Software](UAS Software)
 
 #### Assumptions
 
 ## Developers Notes
 
-- [UAS/Notes](UAS-Notes)
+- [UAS/Notes](UAS Notes)
 
 # See Also
 

@@ -10,7 +10,7 @@ would require a proposal.
 
 HeatSync Labs is now required to record all donations valued at over
 \$50 for tax purposes. After someone accepts a donation be sure to fill
-out a [Donation_Receipt](Donation-Receipt) if applicable.
+out a [Donation_Receipt](Donation Receipt) if applicable.
 
 ## Financial Donations
 

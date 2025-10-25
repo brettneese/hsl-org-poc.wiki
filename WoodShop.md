@@ -1,7 +1,7 @@
 - **Station Champions:** Shaundra Newstead
 - **Communication:** Slack \#woodshop channel
 - **Certification:** ask for a checkout for all tools
-- **Events:** [Woodworking Day](Woodworking-Day)
+- **Events:** [Woodworking Day](Woodworking Day)
 
 # Overview
 
@@ -11,7 +11,7 @@ outside if making excessive dust and debris that would be a fire hazard.
 As of this edit there is not a specific wood shop champion. If you have
 questions post on the Slack channel under woodshop.
 
-Join us on [Woodworking Day](Woodworking-Day) to get started on a project
+Join us on [Woodworking Day](Woodworking Day) to get started on a project
 or get checked out on the tools.
 
 # Woodworking Safety
@@ -153,7 +153,7 @@ tool
 
 ## In Development
 
-- [WoodShop_Basic_Table_Saw_Class](WoodShop-Basic-Table-Saw-Class)
+- [WoodShop_Basic_Table_Saw_Class](WoodShop Basic Table Saw Class)
 
 ## Wood Shop Projects
 

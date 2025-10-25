@@ -1,6 +1,6 @@
 This first picture is just a screenshot of the woodshop Sketchup model.
 
-See Also: [Sander Dust Collector](Sander-Dust-Collector)
+See Also: [Sander Dust Collector](Sander Dust Collector)
 
 ------------------------------------------------------------------------
 

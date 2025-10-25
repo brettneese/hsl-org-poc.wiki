@@ -2,12 +2,12 @@
 
 ## Recurring Events
 
-- [Open Hours](Open-Hours)
+- [Open Hours](Open Hours)
   — Mon, Tue, Wed 7pm - 10pm, Sat noon - 5pm.
 - Craft Night — 1st and 3rd Mondays each month 7pm - 10pm.
 - [Young
-  Makers](Young-Makers) — bimonthly 1st and 3rd Friday 6pm - 10pm.
-- [Hack Your Hackerspace](Hack-Your-Hackerspace) — bi-monthly
+  Makers](Young Makers) — bimonthly 1st and 3rd Friday 6pm - 10pm.
+- [Hack Your Hackerspace](Hack Your Hackerspace) — bi-monthly
   2nd Thursday 7pm, 4th Saturday 9am.
 - Craft Night — 1st and 3rd Monday 7pm - 10pm.
 
@@ -19,7 +19,7 @@
 
 - 3d Printer Day — 1st Sunday noon - 5pm.
 - [Arduino
-  Night](Arduino-Night) — 1st Wednesday 7pm - 10pm.
+  Night](Arduino Night) — 1st Wednesday 7pm - 10pm.
 - [Google Developer Group](https://www.meetup.com/phx-android/) — 3rd
   Thursday 7pm.
 - [AZ Haunters](https://azhaunters.com/) — Halloween themed making at
@@ -119,7 +119,7 @@ topics.
 ### Future Presentations
 
 - [Developing Maintainable
-  Software](Presentations-DMS)
+  Software](Presentations DMS)
 
 ## Past Events
 
@@ -127,11 +127,11 @@ topics.
 2017](https://groups.google.com/g/heatsynclabs/c/zS3v8zAV5fQ/m/sbzW0sxWBgAJ)
 
 - [HotTopics](HotTopics)
-- [One Year Anniversary Party](Laser-Mustache-Party)
+- [One Year Anniversary Party](Laser Mustache Party)
 - [First
-  Friday](First-Friday)
+  Friday](First Friday)
 - [Makerfaire](Makerfaire)
-- [Physical_Data_Recovery](Physical-Data-Recovery)
+- [Physical_Data_Recovery](Physical Data Recovery)
 - Arduino and VOIP - [Dial-a-Lulz](Dial-a-Lulz)
 - Astronomy
 - Eagle PCB Layout and Design

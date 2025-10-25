@@ -24,7 +24,7 @@ projects manageable.
 # How can I tell which is which?
 
 Lab equipment should have an
-[asset tags](asset-tags).
+[asset tags](asset tags).
 
 # Parking Passes
 

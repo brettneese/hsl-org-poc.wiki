@@ -261,9 +261,9 @@ editing text becomes annoying.
 
 You can be done here if you're planning on working on the
 [Mini
-60W Laser](Mini-60W-Laser), but if you want to work on the
+60W Laser](Mini 60W Laser), but if you want to work on the
 [Large
-80W Laser](Large-80W-Laser) you'll need to save it as a different format.
+80W Laser](Large 80W Laser) you'll need to save it as a different format.
 
 #### Do NOT Object to Path Everything
 
@@ -273,7 +273,7 @@ do "Object to Path" on the whole object, this is what it will look like
 when you bring it into
 [LaserCut](LaserCut) on the
 [Large
-80W Laser](Large-80W-Laser).
+80W Laser](Large 80W Laser).
 
 <figure>
 <img src="lasercut-all-s2p.jpg" title="lasercut-all-s2p.jpg"
@@ -361,9 +361,9 @@ to be "Sneakernet"ing your file via a USB drive, so make sure you have
 one handy.
 
 - [Mini
-  60W Laser](Mini-60W-Laser)
+  60W Laser](Mini 60W Laser)
 - [Large
-  80W Laser](Large-80W-Laser)
+  80W Laser](Large 80W Laser)
 
 # External links
 

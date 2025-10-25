@@ -26,8 +26,8 @@ can be removed and updated.
   Labs Training Required".
 - ![<File:No_Trespassing_Sign.zip>](/files/No_Trespassing_Sign.zip "No_Trespassing_Sign.zip")
   We may need a this in Spanish also.
-- [Parking Permits](Parking-Permit) and
-  [Parking Tickets](Parking-Ticket) are used for tagging
+- [Parking Permits](Parking Permit) and
+  [Parking Tickets](Parking Ticket) are used for tagging
   non-lab owned stuff in the lab.
 
 <File:General_No_Trespassing.jpg> <File:General_Do_Not_Enter_Stairs.jpg>
@@ -44,7 +44,7 @@ donation bin between electronics and the woodworking tools area.
 <File:General_Parking_Permits.png>
 
 ## [3d
-Printer Station](3D-Printers)
+Printer Station](3D Printers)
 
 <File:3d_Printing_QR_Code.jpg> <File:3d_Printing_Guidelines.jpg>
 <File:3d_Printing_Donation_Box.jpg> <File:3d_Printing_BYOF.jpg>
@@ -52,16 +52,16 @@ Printer Station](3D-Printers)
 <File:3d_Printing_Wash_Station.jpg>
 
 ## [Arts
-and Crafts](Arts-and-Crafts)
+and Crafts](Arts and Crafts)
 
 <File:Art_Station_Donation_Bin.jpg>
 
-## [Bike Sync Labs](Bicycle-Repair-Station)
+## [Bike Sync Labs](Bicycle Repair Station)
 
 <File:Bicycle_Station_Sign.jpg> <File:Bicycle_Vinyl_Decal.jpg>
 
 ## [Laser
-Station](Laser-Cutters)
+Station](Laser Cutters)
 
 - <figure>
   <embed src="Laser_Scrap_Sign_F.zip" title="Laser Scrap Signage" />
@@ -80,7 +80,7 @@ Station](Laser-Cutters)
 <File:Laser_Scap_Sign.png%7Claser> scrap sign
 
 ## [Machine
-Shop](Machine-Shop)
+Shop](Machine Shop)
 
 <File:Machining_Yellow_Door_Sign.jpg>
 <File:Machining_White_Door_Sign.jpg> <File:Machining_Breaker_Sign.jpg>

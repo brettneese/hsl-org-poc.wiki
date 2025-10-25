@@ -1,6 +1,6 @@
 For the HeatSync laser, see
 [Laser
-Cutter](Laser-Cutter)
+Cutter](Laser Cutter)
 
 # Epilog Resources
 

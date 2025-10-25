@@ -3,40 +3,40 @@
 **Please add links to your projects here, in *reverse chronological*
 order!**
 
-- [Autonomous Hexapod Robot](Autonomous-Hexapod-Robot)
-- [CNC Router](CNC-Router)
-- [LTD Stirling Engine](LTD-Stirling-Engine)
-- [3D Scanner](3D-Scanner)
+- [Autonomous Hexapod Robot](Autonomous Hexapod Robot)
+- [CNC Router](CNC Router)
+- [LTD Stirling Engine](LTD Stirling Engine)
+- [3D Scanner](3D Scanner)
 - [Fakerbot](Fakerbot)
-- [Draw Bot](Draw-Bot)
+- [Draw Bot](Draw Bot)
 - [Drone](Drone)
 - [A-Frame](A-Frame)
 - [SEM
-  Microscopy](SEM-Microscopy)
-- [Nearspace Balloon II](Nearspace-Balloon-2)
-- [Evoked Potential Eye Mask](Evoked-Potential-Eye-Mask)
+  Microscopy](SEM Microscopy)
+- [Nearspace Balloon II](Nearspace Balloon 2)
+- [Evoked Potential Eye Mask](Evoked Potential Eye Mask)
 - [Autohacking](Autohacking)
-- [Operations Software](Operations-Software)
+- [Operations Software](Operations Software)
 
 ## Inactive Projects That Need Your Help
 
 - [Phoenix
-  RepRap](Phoenix-RepRap)
+  RepRap](Phoenix RepRap)
 - [NightVision](NightVision)
 - [Accessibility](Accessibility) grant research
 - [Solar Concentrator Power
-  Generation](Solar-Concentrator)
+  Generation](Solar Concentrator)
 - [SyncSwag](SyncSwag)
 - [Magomatic
-  V2](Magomatic-V2)
+  V2](Magomatic V2)
 - [Hax0r Candy Machine](Hax0r-Candy-Machine)
 
 ## Completed Projects / Hall of Fame
 
 - [LED
-  Whiteboard](LED-Whiteboard)
-- [Creeper Dress Shirt](Creeper-Dress-Shirt)
-- [RFID_Access](RFID-Access) control system in Arduino
+  Whiteboard](LED Whiteboard)
+- [Creeper Dress Shirt](Creeper Dress Shirt)
+- [RFID_Access](RFID Access) control system in Arduino
 - [Loldialer](Loldialer)
 - Potato Cannons
 - [2000 ASU EAP Grant Proposal](2kproposal)
@@ -47,20 +47,20 @@ order!**
 - Cameras at HeatSync
 - [Epilog](Epilog)
 - [Microwave-Oven Smelting
-  Furnace](Microwave-Furnace)
+  Furnace](Microwave Furnace)
 - [ToolsDB](ToolsDB)
 - [Starting a Non-Profit](Starting-a-Non-Profit)
 - [Pebble](Pebble) Arduino
   workshop resources
-- [Laser Cutter Kickstarter](Laser-Cutter-Kickstarter)
-- [Nearspace Balloon](Nearspace-Balloon)
+- [Laser Cutter Kickstarter](Laser Cutter Kickstarter)
+- [Nearspace Balloon](Nearspace Balloon)
 - [Reflow
   Toaster](http://www.sparkfun.com/commerce/tutorial_info.php?tutorials_id=60)
 - [IdeaPad
   S10-3t](IdeaPad-S10-3t)
-- [Tesla Coil](Tesla-Coil)
+- [Tesla Coil](Tesla Coil)
 - [Arduino
-  IR Pet](Arduino-IR-Pet) "Tamogachi" Arduino workshop resources
+  IR Pet](Arduino IR Pet) "Tamogachi" Arduino workshop resources
 
 ## Project Idea Wall
 
@@ -86,7 +86,7 @@ order!**
 - Soda and Mentos Powered Cannon
 - Spy Gadgets
 - Vacuuform Table
-- [Wearable Computing](Wearable-Computing)
+- [Wearable Computing](Wearable Computing)
 - Whimshurst Generator
 - Work With Schools
 - [Pick and

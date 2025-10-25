@@ -167,7 +167,7 @@ to see if anyone has found what you are looking for.
 No big deal! If its a small hand tool or bit, place it in the broken
 tools bin. It is as of this writing a plastic bin placed near the first
 aid kit at the entry to the shop. Also notify the
-[station champions](Operations-team) and/or post it to the
+[station champions](Operations team) and/or post it to the
 relevant Slack Channel or on the discussion group.
 
 # Q: Where do I park?

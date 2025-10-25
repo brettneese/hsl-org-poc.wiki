@@ -1,7 +1,7 @@
 ## Overview
 
 IT is organized and managed by the
-[Operations team](Operations-team), primarily Will Bradley and
+[Operations team](Operations team), primarily Will Bradley and
 Ryan Rix. Our network is a pretty standard network, all things
 considered, with a few caveats:
 

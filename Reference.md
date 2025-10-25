@@ -5,7 +5,7 @@ Reference material goes here.
 - [Arduino](Arduino)
 - [Pebble](Pebble)
 - [Arduino
-  IR Pet](Arduino-IR-Pet)
+  IR Pet](Arduino IR Pet)
 
 ## See Also
 
