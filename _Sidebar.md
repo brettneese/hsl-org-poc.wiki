@@ -43,6 +43,3 @@
 ### Public Info
 - [Press Kit](Press-Kit)
 - [Press](Press)
-
----
-[All Pages](/_pages)
