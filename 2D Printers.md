@@ -17,4 +17,4 @@ the help of a writing implement like a pen, marker, etc.
 ## Any Writing Implement Within Reason
 
 - [Vinyl
-  Cutter](Vinyl Cutter)
+  Cutter](Vinyl-Cutter)

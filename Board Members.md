@@ -25,7 +25,7 @@ If you are interested in how these people got to be on the board, look
 at this page:
 
 - [Board
-  Elections](Board Elections)
+  Elections](Board-Elections)
 
 ## Past Board Members Since 2022
 

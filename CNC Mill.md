@@ -1,5 +1,5 @@
 See [CNC
-Mill Notes](CNC Mill Notes) for notes made in preparation for teaching a class.
+Mill Notes](CNC-Mill-Notes) for notes made in preparation for teaching a class.
 
 ## Certification
 
@@ -111,9 +111,9 @@ dual-boot. These are the config files:
 
 LinuxCNC Config Files
 
-[LinuxCNC Inches ini file](LinuxCNC Inches ini file)
+[LinuxCNC Inches ini file](LinuxCNC-Inches-ini-file)
 
-[LinuxCNC Pinout](LinuxCNC Pinout)
+[LinuxCNC Pinout](LinuxCNC-Pinout)
 
 <figure>
 <embed src="RF-31.pdf" title="File:RF-31.pdf" />

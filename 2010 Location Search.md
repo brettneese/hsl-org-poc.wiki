@@ -6,22 +6,22 @@
 few months. While this move will mean a lot more space for
 [gangplank](http://gangplankhq.com/), the space
 [HeatSync
-Labs](HeatSync Labs) will occupy at the new [gangplank](http://gangplankhq.com/)
+Labs](HeatSync-Labs) will occupy at the new [gangplank](http://gangplankhq.com/)
 location will either remain the same or become less permanent for our
 tools and resources. Since the primary objective of our nonprofit
 organization is to acquire tools we can have available and ready to use
-24/7, the presiding [Board of Directors](Board Members) feel that any move
+24/7, the presiding [Board of Directors](Board-Members) feel that any move
 should represent a step forward, not sideways or backwards. This, along
 with the amazing growth in our membership and some interesting
 opportunities, has led to a search for a home for
 [HeatSync
-Labs](HeatSync Labs).
+Labs](HeatSync-Labs).
 
 Picking a long-term home is difficult. On the one hand, there are the
 set of paying members who are attending meetings. On the other hand
 there are all those other people who you would love to have come attend
 meetings, but who may be hindered by the distance. The
-[Board of Directors](Board Members) realizes that
+[Board of Directors](Board-Members) realizes that
 surveying current attendees includes a selection bias. Many people
 currently attending may want to keep the current location because it's
 convenient. Meanwhile there may be a good number of people who do not
@@ -34,10 +34,10 @@ group is better positioned for its long-term goals.
 
 If you have <b><u>comments, concerns, or questions you would like to
 voice</u></b> to the
-[Board](Board Members) and the
+[Board](Board-Members) and the
 members regarding what you would like to see out of a new location for
 [HeatSync
-Labs](HeatSync Labs) please <b>include it in a subsection under <i><u>The Voice of
+Labs](HeatSync-Labs) please <b>include it in a subsection under <i><u>The Voice of
 the People: Comments and Concerns</u></i></b>.
 
 <big><b>Questions regarding the new location will be answered at the
@@ -58,17 +58,17 @@ April 29th meeting</b></big>.
 # Capability
 
 Filing the 501c3 documentation financials really allowed the
-[presiding board](Board Members) to estimate the feasibility
+[presiding board](Board-Members) to estimate the feasibility
 of our organization over the next few years. These preparations and
 figures showed that assuming a conservative price including both
 utilities and insurance for the Phoenix region,
 [HeatSync
-Labs](HeatSync Labs) would need a <b>bare minimum of 25 members at a \$50 per month
+Labs](HeatSync-Labs) would need a <b>bare minimum of 25 members at a \$50 per month
 \[<https://www.paypal.com/cgi-bin/webscr>\| membership\] in order to
 afford a space of approximately \$1500 a month</b>. Without at least 25
 paying members, it would be <i>impossible</i> for
 [HeatSync
-Labs](HeatSync Labs) to afford a <i>reasonable</i> space.
+Labs](HeatSync-Labs) to afford a <i>reasonable</i> space.
 
 Moreover, the aforementioned price is a conservative estimate and does
 not include the <i>additional</i> possibility of leasing and/or taking
@@ -115,11 +115,11 @@ Az](http://maps.google.com/maps?f=q&source=s_q&hl=en&geocode=&q=260+south+arizon
 Residential house that was modified to be a spa.
 
 **Cost:** Negotiations are at \$1250 a month currently, but the
-[Board of Directors](Board Members) feel that it may be
+[Board of Directors](Board-Members) feel that it may be
 worth paying \$500-\$800 per month for it. The owner originally proposed
 the price of ~\$1000 per month as long as
 [HeatSync
-Labs](HeatSync Labs) renovated the building to his specifications, our response was
+Labs](HeatSync-Labs) renovated the building to his specifications, our response was
 \$500 to which he said something could be worked out but hasn't been in
 contact since.
 **Size:** 900 square feet
@@ -142,7 +142,7 @@ AZ](http://maps.google.com/maps?f=q&source=s_q&hl=en&geocode=&q=242+South+Wall+S
 
 ### Other Considerations
 
-- Traditional busted [hackerspace](How To Hackerspace) feel.
+- Traditional busted [hackerspace](How-To-Hackerspace) feel.
 
 ## Innovations Chandler
 
@@ -195,7 +195,7 @@ Az](http://maps.google.com/maps?f=q&source=s_q&hl=en&geocode=&q=+145+S+79th+stre
 
 - Less in Chandler, but still quite within Chandler
 - More sterile environment, entrepreneurial and business-y vs. the
-  typical artists/[hackerspace](How To Hackerspace) model
+  typical artists/[hackerspace](How-To-Hackerspace) model
 
 ## D.A. Thierren's Downtown Art Building
 
@@ -219,7 +219,7 @@ don't.
 
 - CAM for
   [First
-  Friday](First Friday), shared electricity, etc.
+  Friday](First-Friday), shared electricity, etc.
 - Downtown PHX arts district area
 - Communal facilities-outside area for performance and chilling - inside
   area for workshops and classrooms
@@ -229,7 +229,7 @@ don't.
 - Some reports that David is a strong personality
 - Frankly, in some ways,
   [HeatSync
-  Labs](HeatSync Labs) is in competition with DA. We are our own incubator with our
+  Labs](HeatSync-Labs) is in competition with DA. We are our own incubator with our
   own model. This could result in either competition or cooperation with
   the other artists there.
 
@@ -242,7 +242,7 @@ don't.
   We'll get cooling in ASAP. New rear double doors will be later, as
   rent comes in
 - 1M in insurance necessary
-- More of an artsy style [hackerspace](How To Hackerspace)
+- More of an artsy style [hackerspace](How-To-Hackerspace)
 
 # Additional Options
 
@@ -254,11 +254,11 @@ free to dig through this list for gems
 
 ### Start Small
 
-A lot of the [hackerspace](How To Hackerspace) how to's caution to start small and
+A lot of the [hackerspace](How-To-Hackerspace) how to's caution to start small and
 I personally subscribe to that idea. If we could just use someones
 garage and start compiling tools people could visualize what their
 member fees get them. 24/7 is also rather ambitious to start with. Many
-of the existing popular [hackerspace](How To Hackerspace) aren't 24/7 and they're proven and
+of the existing popular [hackerspace](How-To-Hackerspace) aren't 24/7 and they're proven and
 up and running. An interesting concept I saw was a doorman twitter
 account which people could follow at any point in the day to see if a
 keyholder was present and therefore the doors were open.
@@ -277,7 +277,7 @@ Things I would like to see in a leased space include:
 
 I know others have expressed a 'safe location' as something that is
 important, but here too some of the
-[hackerspace](How To Hackerspace) how-to's recommend explicitly
+[hackerspace](How-To-Hackerspace) how-to's recommend explicitly
 looking for sketchy and therefor cheap neighborhoods. We also want the
 space to be friendly to all night traffic and all night machine noise.
 

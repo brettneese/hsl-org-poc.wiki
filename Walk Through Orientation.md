@@ -16,11 +16,11 @@ to hell quickly.
 
 - Encourage new members to be familiar with the following;
   - Wiki;
-    [Main Page](Main Page),
+    [Main Page](Main-Page),
     [Bylaws](Bylaws),
     [Faq](Faq)
   - [Code of Conduct](Bylaws#CODE-OF-CONDUCT)
-  - [Liability Waiver](Liability Waiver)
+  - [Liability Waiver](Liability-Waiver)
 
 ## Safety
 
@@ -87,7 +87,7 @@ to hell quickly.
 
 ## Hack Your Hackerspace Meetings
 
-- [Hack Your Hackerspace](Hack Your Hackerspace) is when our
+- [Hack Your Hackerspace](Hack-Your-Hackerspace) is when our
   community gets together to improve the space and clean up.
   - The 2nd Thursday 7pm each month and 4th Saturday each month.
 - To make proposals, just send an email to the google group with the

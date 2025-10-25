@@ -19,16 +19,16 @@ asking Darrell for help setting it up.
 
 # Tools
 
-- [Mini Mill](Mini Mill)
+- [Mini Mill](Mini-Mill)
   - [Mini Mill Central
     Machinery](https://drive.google.com/drive/folders/1CGHt1VYwuXsn87sUDjLvvVM7yX74rRln)
 - [The Blue
   Mill](https://drive.google.com/drive/folders/1rQvzQoBe5gYBewk1EDHVS26EffbWSkcz).
   Parts of a Sheldon and Rosnok (not 100% sure)
-- [CNC Mill](CNC Mill)
+- [CNC Mill](CNC-Mill)
   - [CNC
-    Mill Notes](CNC Mill Notes)
-  - [CNC Mill Certification Class](CNC Mill Certification Class)
+    Mill Notes](CNC-Mill-Notes)
+  - [CNC Mill Certification Class](CNC-Mill-Certification-Class)
   - [CNC
     Mill](https://drive.google.com/drive/folders/1PlVlGvG7gO5_BHSXrYuvUXZfxU7Ucfy5).
     Someone's DIY conversion from a manual mill to a CNC

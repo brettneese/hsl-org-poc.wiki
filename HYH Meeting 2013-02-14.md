@@ -1,9 +1,9 @@
 This page was copied from
-[HYH Meeting Template](HYH Meeting Template) by
+[HYH Meeting Template](HYH-Meeting-Template) by
 [User:Will](User:Will). If
 you would like to change the structure of how future meetings perform,
 please make any modifications to
-[HYH Meeting Template](HYH Meeting Template). If you would like
+[HYH Meeting Template](HYH-Meeting-Template). If you would like
 to propose something at the next meeting, bring it up on the mailing
 list with "PROPOSAL:" in the subject line and Phong will add it to the
 next meeting's agenda.

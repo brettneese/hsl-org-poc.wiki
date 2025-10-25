@@ -2,14 +2,14 @@
 
 This is the main quick guide for the **Mini 60W Laser**. See the
 [Laser
-Cutters](Laser Cutters) page for more laser cutter information.
+Cutters](Laser-Cutters) page for more laser cutter information.
 
 ## What you can cut
 
 These lists are not exhaustive. If your material is not on either list,
 ask first!
 
-- See the [Laser Material Guidelines](Laser Material Guidelines) for a
+- See the [Laser Material Guidelines](Laser-Material-Guidelines) for a
   list of materials and common speed and power settings.
 
 # Lightburn Software
@@ -62,12 +62,12 @@ details after your eyes glaze over.
 The process for focusing the laser is the same for both lasers, the only
 difference is that you do it using the
 [LaserCut
-5.3](LaserCut 5.3) software on the
+5.3](LaserCut-5.3) software on the
 [Large
-80W Laser](Large 80W Laser) and you use the manual knob on this one.
+80W Laser](Large-80W-Laser) and you use the manual knob on this one.
 
 - [Laser
-  Focus](Laser Focus)
+  Focus](Laser-Focus)
 
 # Dump for notes
 

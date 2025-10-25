@@ -1,9 +1,9 @@
 Arduino Night is a time honored tradition that was originally started by
 another group at Gangplank and soon thereafter, adopted by
 [HeatSync
-Labs](HeatSync Labs).
+Labs](HeatSync-Labs).
 [HeatSync
-Labs](HeatSync Labs) opens the door to welcome members of the community at large to
+Labs](HeatSync-Labs) opens the door to welcome members of the community at large to
 share knowledge and ideas on the Arduino microcontroller. Check the
 [Event Calendar](http://www.heatsynclabs.org/events/) for upcoming
 Arduino nights.

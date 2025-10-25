@@ -1,6 +1,6 @@
 In this FAQ for the
 [Laser
-Cutters](Laser Cutters) we will be listing all the questions people have and attempt
+Cutters](Laser-Cutters) we will be listing all the questions people have and attempt
 to answer them or link to answers. This will serve as a single
 searchable page for questions.
 
@@ -82,10 +82,10 @@ searchable page for questions.
 
 ## Q: What materials can I cut or engrave with the laser?
 
-- The [Laser Material Guidelines](Laser Material Guidelines) wiki
+- The [Laser Material Guidelines](Laser-Material-Guidelines) wiki
   page aims to cover that.
 - There is also a growing collection of samples in the
-  [Laser Example Book](Laser Example Book). Please help us make
+  [Laser Example Book](Laser-Example-Book). Please help us make
   this book more useful.
 
 ## Q: Should I change the speed or the power?

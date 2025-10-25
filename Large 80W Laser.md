@@ -2,8 +2,8 @@
 
 This is the quick guide for the **Large 80W Laser Cutter**. See the
 [Laser
-Cutters](Laser Cutters) page for more laser cutter information. For an even briefer
-guide see the [Cheat Sheet](Large 80W Laser Cheat Sheet).
+Cutters](Laser-Cutters) page for more laser cutter information. For an even briefer
+guide see the [Cheat Sheet](Large-80W-Laser-Cheat-Sheet).
 
 ## Size
 
@@ -19,7 +19,7 @@ material will be too high and hit the cone of the laser.*
 These lists are not exhaustive. If your material is not on either list,
 ask first!
 
-- See the [Laser Material Guidelines](Laser Material Guidelines) for a
+- See the [Laser Material Guidelines](Laser-Material-Guidelines) for a
   list of materials and common speed and power settings.
 
 ## Operation
@@ -39,7 +39,7 @@ ask first!
 
 1.  Start the
     [LaserCut
-    5.3](LaserCut 5.3)
+    5.3](LaserCut-5.3)
     1.  Communication Problem?
         1.  Click download to regain communication
         2.  Save work
@@ -57,7 +57,7 @@ ask first!
 2.  Shapes, Text, Graphics
     1.  Use
         [LaserCut
-        5.3](LaserCut 5.3) for simple work, or
+        5.3](LaserCut-5.3) for simple work, or
     2.  Import from Adobe Illustrator,
         [Inkscape](Inkscape),
         Corel, AutoCad, etc
@@ -85,10 +85,10 @@ ask first!
     necessary)
 
 - [Focus the
-  laser](Laser Focus)
+  laser](Laser-Focus)
 
 #### **If you run the head through the table hit the E-STOP and see [Laser Cutter Emergency
-Guidelines](Laser Cutter Emergency Guidelines)**
+Guidelines](Laser-Cutter-Emergency-Guidelines)**
 
 ### Send your design to the laser
 
@@ -127,7 +127,7 @@ the machine control pad (lower right) and re-upload and try again.
 ### Safety
 
 1.  Remember your
-    [Laser Cutter Safety Training](Laser Cutter Safety Training)
+    [Laser Cutter Safety Training](Laser-Cutter-Safety-Training)
     1.  Locate water spray bottle
     2.  Locate fire extinguisher
     3.  Most flare-ups will self-extinguish when the laser stops

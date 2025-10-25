@@ -69,7 +69,7 @@ in acid.
 
 ### Laser Process
 
-See also: [Stencil Etching](Stencil Etching) -- for solder stencils.
+See also: [Stencil Etching](Stencil-Etching) -- for solder stencils.
 
 - Single-sided only unless you're very handy with a jig. This means
   single-sided copper board, too, unless you feel like wasting a bunch

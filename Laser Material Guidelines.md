@@ -62,7 +62,7 @@ few really important reasons:
 - E Scan Gap == Engrave Scan Gap
 
 # [Large
-80W Laser](Large 80W Laser)
+80W Laser](Large-80W-Laser)
 
 ## Acrylic
 
@@ -234,7 +234,7 @@ any depth. You can probably even go faster than 300.
 `20  20  70  `
 
 # [Mini
-60W Laser](Mini 60W Laser)
+60W Laser](Mini-60W-Laser)
 
 ## Acrylic
 

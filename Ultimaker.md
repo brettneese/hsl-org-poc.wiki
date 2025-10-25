@@ -3,7 +3,7 @@
 
 ## Basics
 
-Take a look at our [Ultimaker Quickstart Guide](Ultimaker Quickstart Guide) for
+Take a look at our [Ultimaker Quickstart Guide](Ultimaker-Quickstart-Guide) for
 your five minute crash course on the Ultimaker 3D printer.
 
 ## Future Plans

@@ -19,7 +19,7 @@ the other.
             isn't as likely.
     4.  **If you run the head through the table hit the E-STOP and see
         [Laser Cutter Emergency
-        Guidelines](Laser Cutter Emergency Guidelines)**
+        Guidelines](Laser-Cutter-Emergency-Guidelines)**
 
 # Out of focus
 

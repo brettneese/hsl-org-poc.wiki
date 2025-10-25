@@ -1,3 +1,3 @@
 1.  REDIRECT
     [Mini
-    60W Laser](Mini 60W Laser)
+    60W Laser](Mini-60W-Laser)

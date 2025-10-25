@@ -45,7 +45,7 @@ the lab, helping with community projects, and planning projects.
 - The second part is getting stuff done:
   - Clean/fix/replace/action everything.
   - New members can get their boxes, and do a
-    [self guided orientation](Walk Through Orientation) if no
+    [self guided orientation](Walk-Through-Orientation) if no
     volunteers give an orientation.
   - Review the collect your stuff shelf (aka lost and found), and the
     free stuff shelf. Removing old items from the lab into trash or

@@ -6,13 +6,13 @@
 
 ## Overview
 
-HeatSync Labs has an **[80 Watt Laser Cutter](Large 80W Laser)** and
-**[60 Watt Laser Cutter](Mini 60W Laser)**. You must be
+HeatSync Labs has an **[80 Watt Laser Cutter](Large-80W-Laser)** and
+**[60 Watt Laser Cutter](Mini-60W-Laser)**. You must be
 certified to use the laser cutter on your own.
 
 As you have questions using the laser please consider using our
 **[Laser FAQ
-page](Laser FAQ)**. By having a single searchable page things will be easier for
+page](Laser-FAQ)**. By having a single searchable page things will be easier for
 everyone.
 
 If there are problems that cause the laser not to be safe to use;
@@ -44,7 +44,7 @@ training class. Here are some highlights.
 Some of the current and past events for the laser cutter:
 
 - Laser Certification on the 4th Friday every month.
-- [Laser Meetup](Monthly Laser Meetup) 1st Sunday of every month
+- [Laser Meetup](Monthly-Laser-Meetup) 1st Sunday of every month
   05/07/2023 thru 01/05/2025
 - [Build-A-Bot series](Build-A-Bot)
 - [Laser Cut Box Making](https://guestlist.co/events/712497)

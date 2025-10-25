@@ -30,7 +30,7 @@ and
 [Harvard](https://www.health.harvard.edu/blog/volunteering-may-be-good-for-body-and-mind-201306266428).
 
 To learn more about volunteering, come to a
-[Hack Your Hackerspace](Hack Your Hackerspace) meeting and
+[Hack Your Hackerspace](Hack-Your-Hackerspace) meeting and
 stick around afterwards to chat with some of our volunteer leaders. If
 you can't be here on a Thursday evening, talk to us through our [Google
 group](https://groups.google.com/forum/?fromgroups#!forum/heatsynclabs)
@@ -66,5 +66,5 @@ Tell us about it! Even our engagement drive itself is community driven.
 Talk to us on our [Google
 group](https://groups.google.com/forum/?fromgroups#!forum/heatsynclabs),
 [on Slack](http://bit.ly/hslslack), or at
-[Hack Your Hackerspace](Hack Your Hackerspace). Help us find
+[Hack Your Hackerspace](Hack-Your-Hackerspace). Help us find
 new ways for people to join in!

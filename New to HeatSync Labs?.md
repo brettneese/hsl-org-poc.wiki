@@ -26,10 +26,10 @@ wondered what was holding us back. We decided to join in on the fun.
 - Here's a direct link to [member sign
   up](https://members.heatsynclabs.org/users/sign_up)
 - Regardless of membership come to
-  [Hack Your Hackerspace](Hack Your Hackerspace) (HYH) and get
+  [Hack Your Hackerspace](Hack-Your-Hackerspace) (HYH) and get
   an orientation
 - If you can't make HYH read through the
-  [Walk Through Orientation](Walk Through Orientation) page
+  [Walk Through Orientation](Walk-Through-Orientation) page
 - As soon as you are a paying member you can ask any current member for
   help getting a box or your locker set up
 
@@ -87,11 +87,11 @@ sections like this on the wiki. I'm doing it right now. :)
 
 Those are just examples. Ask around and find out what else you can help
 with. Or come up with your own ideas and bring them up at
-[Hack Your Hackerspace](Hack Your Hackerspace). We want to help
+[Hack Your Hackerspace](Hack-Your-Hackerspace). We want to help
 you find a fulfilling path here at HeatSync Labs.
 
 To learn more take a look at our wiki page on
-[Joining_In](Joining In).
+[Joining_In](Joining-In).
 
 ## Stuff at the Lab
 

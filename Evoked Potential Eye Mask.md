@@ -80,7 +80,7 @@ disassembly/washing
 
 [EPEM Source Code](EPEM-Source-Code)
 [EPEM
-Schematics](EPEM Schematics)
+Schematics](EPEM-Schematics)
 
 ## Links
 

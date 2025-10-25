@@ -1,1 +1,1 @@
-See [Operations team](Operations team)
+See [Operations team](Operations-team)

@@ -8,19 +8,19 @@ pages for text, materials, or tools available for checkout.
 
 ### List of Processes
 
-- [Paper Electronics](Paper Electronics)
+- [Paper Electronics](Paper-Electronics)
 - [PCB
-  Etching](PCB Etching)
-- [Stencil Etching](Stencil Etching)
-- [Toaster Oven Reflow Soldering](Toaster Oven Reflow Soldering)
+  Etching](PCB-Etching)
+- [Stencil Etching](Stencil-Etching)
+- [Toaster Oven Reflow Soldering](Toaster-Oven-Reflow-Soldering)
 - [Vacuum
-  Forming](Vacuum Forming)
+  Forming](Vacuum-Forming)
 - [Microfiche](Microfiche)
 - [3D
   Printing!](Fakerbot)
 - [Laser
   Cutting](Lasering)
-  - [Laser Cutting Leather](Laser Cutting Leather) (i.e. for
+  - [Laser Cutting Leather](Laser-Cutting-Leather) (i.e. for
     laptop bags)
 - [Tapping](Tapping)
 - [NutsandBolts](NutsandBolts)

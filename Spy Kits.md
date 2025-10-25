@@ -6,7 +6,7 @@ This is a central resource for the Spy Kit pages
 
 These are all projects that are currently in active development
 
-- [Laser Microphone](Laser Microphone)
+- [Laser Microphone](Laser-Microphone)
 - [NightVision](NightVision)
 
 ## Research
@@ -15,9 +15,9 @@ These are projects that have been researched but are not currently
 considered to be in active development
 
 - [Micro
-  Earpiece](Micro Earpiece)
+  Earpiece](Micro-Earpiece)
 - [Infrared
-  Bug](Infrared Bug)
+  Bug](Infrared-Bug)
 
 ## Ideas
 

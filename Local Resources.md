@@ -101,7 +101,7 @@ Phoenix, AZ 85034
 
 Remember HeatSync has its own
 [Laser
-Cutter](Laser Cutter) too!
+Cutter](Laser-Cutter) too!
 
 #### ITC Manufacturing
 

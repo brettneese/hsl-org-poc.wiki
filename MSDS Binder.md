@@ -1,5 +1,5 @@
 See also:
-[MSDS Index](MSDS Index)
+[MSDS Index](MSDS-Index)
 
 ## HeatSync Labs MSDS Binder
 

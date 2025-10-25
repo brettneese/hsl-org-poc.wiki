@@ -222,7 +222,7 @@ etiquette.
 - HeatSync Training required for use
 
 See [Laser
-Cutters](Laser Cutters)
+Cutters](Laser-Cutters)
 
 ### Metalworking Tools
 
@@ -343,7 +343,7 @@ wooden handles are readily available for common file sizes.</li>
 #### Mill
 
 **Main Article:
-[Mini Mill](Mini Mill)**
+[Mini Mill](Mini-Mill)**
 
 - Printable class handout:
   ![<File:Heatsync_Labs_Milling_101.doc>](/files/Heatsync_Labs_Milling_101.doc "Heatsync_Labs_Milling_101.doc")
@@ -405,7 +405,7 @@ the same mill and feed rate.</li>
 
 ### CNC Mill
 
-See [CNC Mill](CNC Mill)
+See [CNC Mill](CNC-Mill)
 HeatSync Training, or other formal training plus a basic HSL "test-out", required for use
 
 - Mill rules apply to CNC Mill

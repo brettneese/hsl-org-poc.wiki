@@ -4,7 +4,7 @@ Monthly Laser Meetup **was** on the First Sunday of the month between
 10:00 AM and 2:00 PM. from 05/07/2023 until 01/07/2025
 
 See [Laser
-Cutters](Laser Cutters) page for more info about HeatSync Labs Laser Cutters.
+Cutters](Laser-Cutters) page for more info about HeatSync Labs Laser Cutters.
 
 ## Event Description
 

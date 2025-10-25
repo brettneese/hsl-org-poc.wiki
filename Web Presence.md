@@ -77,7 +77,7 @@ MediaWiki 1.19 (ca 2012)
 Bushman, Summer 2022
 
 - Bob's first pass, from long ago:
-  [MediaWiki_On_Lightsail](MediaWiki On Lightsail)
+  [MediaWiki_On_Lightsail](MediaWiki-On-Lightsail)
 - More recent pass by Bob, on his own stuff: [MediaWiki
   Install](https://wiki.traxel.com/index.php/MediaWiki_Install)
 - ~~Bob's current attempt: [MediaWiki on

@@ -10,7 +10,7 @@ help collect other resources that are not station specific.
   has pdfs of of the manuals for many of our tools.
 - [Bob Ross](Hewlett-Packard-CP5525DN(BobRoss)) the color laser printer.
 - [Class
-  Laptops](Class Laptops)
+  Laptops](Class-Laptops)
 - [Nuts and
   Bolts](NutsandBolts) however that page is very out of date. Many new
   contributions have been made and it could use a lot of sorting.

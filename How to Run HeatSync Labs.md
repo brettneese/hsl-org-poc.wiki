@@ -11,14 +11,14 @@ The role of the Board of HeatSync Labs has three parts:
 
 - Current
   [Board
-  Members](Board Members)
+  Members](Board-Members)
 - Elections: October, with November transition.
 
 ## Everyone
 
 - Try to be physically at the lab as often as possible
 - Specifically be at the lab for
-  [Hack Your Hackerspace](Hack Your Hackerspace) night
+  [Hack Your Hackerspace](Hack-Your-Hackerspace) night
 - Convert strangers into members
 - Serve on committees
 - Fund raise

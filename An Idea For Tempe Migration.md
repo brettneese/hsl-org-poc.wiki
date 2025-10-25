@@ -6,9 +6,9 @@ work.
 
 I added a hypothetical
 [Ten Thousand Foot Layout
-Concept](Ten Thousand Foot Layout Concept).
+Concept](Ten-Thousand-Foot-Layout-Concept).
 
-See Also: [New Space Noodling 2020](New Space Noodling 2020)
+See Also: [New Space Noodling 2020](New-Space-Noodling-2020)
 
 # Investors
 

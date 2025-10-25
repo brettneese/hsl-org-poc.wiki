@@ -4,7 +4,7 @@
 
 We now have our own 100-watt laser! See the
 [Laser
-Cutter](Laser Cutter) page for more info.
+Cutter](Laser-Cutter) page for more info.
 
 ## ASU Tempe
 

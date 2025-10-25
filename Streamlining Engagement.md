@@ -28,12 +28,12 @@ for the other stations.
 ## Walk Through Orientations
 
 When I was new to the lab Will would email people and coordinate a
-[Orientation](Walk Through Orientation). I helped with this at the time and
+[Orientation](Walk-Through-Orientation). I helped with this at the time and
 have done so at different times. Unfortunately it is very frustrating
 when you have people reschedule on short notice or just not show up.
 Rather than repeatedly trying to coordinate schedules my current
 suggestion is to do this during
-[HYH](Hack Your Hackerspace). We
+[HYH](Hack-Your-Hackerspace). We
 do need to update the information that people see when they sign up so
 they don't expect an email follow up and not receive one.
 
@@ -42,7 +42,7 @@ they don't expect an email follow up and not receive one.
 These are some other projects I have done to improve the experience for
 new people.
 
-The [Hosting Spreadsheet](Hosting Signup Solution) helps us reduce the
+The [Hosting Spreadsheet](Hosting-Signup-Solution) helps us reduce the
 times when the doors are locked when we say we are open. There is also
 hope that new people become of the opportunity to co-host which reduces
 the times people come in and leave before anyone even addresses them.
@@ -50,20 +50,20 @@ the times people come in and leave before anyone even addresses them.
 I worked on the [VolunteerMatch](VolunteerMatch) project in part to get new
 people to co-host.
 
-Hosting [Woodworking_Day](Woodworking Day) and looking for someone with
+Hosting [Woodworking_Day](Woodworking-Day) and looking for someone with
 more experience to help with it.
 
 Working on Metal Mondays to have a regular monthly event for machining
 and metal working.
 
-The [Event Notifications](Event Notifications) project is to make
+The [Event Notifications](Event-Notifications) project is to make
 sure people that learn about the lab can get reminders about events they
 will be interested in.
 
-The [Station Screensavers](Station Screensavers) are meant to help
+The [Station Screensavers](Station-Screensavers) are meant to help
 people who are new see the possibilities and get inspired.
 
-The [Laser Example Book](Laser Example Book) is meant to be a tool
+The [Laser Example Book](Laser-Example-Book) is meant to be a tool
 for those new to the laser cutter more easily navigate what settings for
 engraving, and now material settings and more.
 

@@ -23,7 +23,7 @@ ask for help on Slack if you are new to it and need help.
 
 ## LaserPoint II
 
-- [Using Sir-Cuts-A-Lot](Using the vinyl cutter)
+- [Using Sir-Cuts-A-Lot](Using-the-vinyl-cutter)
 - [LaserPoint II User
   Manual](https://uscutter.com/content/PDFs/LaserPointII_Manual_6_27_2016.pdf)
 - [Software: Sure Cuts A Lot
